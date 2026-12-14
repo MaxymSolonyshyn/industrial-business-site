@@ -2,15 +2,10 @@ import { NextResponse } from "next/server";
 import nodemailer, { type Transporter } from "nodemailer";
 import { validateContact, escapeHtml } from "@/lib/contact";
 import { rateLimit } from "@/lib/rateLimit";
+import { clientIp } from "@/lib/clientIp";
 
 // Generous cap for a form that only carries name/email/phone/message (< ~6 KB).
 const MAX_BODY_BYTES = 16 * 1024;
-
-function clientIp(req: Request): string {
-    const forwarded = req.headers.get("x-forwarded-for");
-    if (forwarded) return forwarded.split(",")[0].trim();
-    return req.headers.get("x-real-ip") ?? "unknown";
-}
 
 // Reuse one transporter across requests (created lazily on first use) and bound
 // every SMTP step with timeouts, so a hung Gmail connection can't hang the

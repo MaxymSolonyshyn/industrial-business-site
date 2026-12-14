@@ -59,6 +59,10 @@ the contact form needs the `EMAIL_*` values to send.
 | `SENTRY_ORG`, `SENTRY_PROJECT`, `SENTRY_AUTH_TOKEN` | Source map upload at build time |
 | `NEXT_PUBLIC_GA_ID` | GA4 Measurement ID |
 
+## Known limitations
+
+- The contact form rate limit is kept in memory, so each instance counts separately; production use needs a shared store such as Upstash Redis.
+
 ## License
 
 [MIT](./LICENSE)
