@@ -6,8 +6,8 @@ export const siteConfig = {
     email: "info@example.com",
     telephone: "+39 000 000 0000",
     description:
-        "Industrial Co. — industrial supplier providing dependable mechanical, electrical, " +
-        "and energy equipment with end-to-end project support worldwide.",
+        "Industrial Co. sources electrical, rotating and process equipment for energy and industrial " +
+        "projects, with procurement, inspection and after-sales support in one place.",
     locale: "en",
     keywords: [
         "industrial equipment",

@@ -1,23 +1,23 @@
 {
   "metadata": {
     "site_title": "Industrial Co. — Industrial Equipment & Project Solutions",
-    "site_description": "Industrial Co. — industrial supplier providing dependable mechanical, electrical, and energy equipment with end-to-end project support worldwide.",
-    "home_h1": "Industrial Co. — Industrial equipment and project solutions",
+    "site_description": "Industrial Co. sources electrical, rotating and process equipment for energy and industrial projects, with procurement, inspection and after-sales support in one place.",
+    "home_h1": "Industrial Co. — Equipment supply and project procurement",
     "about": {
       "title": "About Us",
-      "description": "Learn about Industrial Co., an industrial supplier providing mechanical, electrical, and energy equipment with end-to-end project support worldwide."
+      "description": "Who we are: Industrial Co. connects industrial buyers with qualified manufacturers and manages equipment supply from the first enquiry to delivery."
     },
     "services": {
       "title": "Services",
-      "description": "Industrial Co. services: rigorous factory audits, on-site inspections, competitive sourcing, and technical consultation for industrial equipment worldwide."
+      "description": "Procurement, EPC subcontracting, supplier qualification, factory inspections, project supply and warranty support from Industrial Co."
     },
     "products": {
       "title": "Products & Solutions",
-      "description": "Explore Industrial Co.'s range of high-quality mechanical, electrical, and energy equipment and tailor-made industrial project solutions."
+      "description": "Electrical, rotating and process equipment, OEM spare parts and complete EPC packages sourced by Industrial Co. for industrial projects."
     },
     "contacts": {
       "title": "Contacts",
-      "description": "Get in touch with Industrial Co. in Milan, Italy for industrial sourcing, technical consultation, and tailor-made equipment solutions."
+      "description": "Contact Industrial Co. in Milan to discuss equipment sourcing, a quotation or technical support for your next industrial project."
     }
   },
 
@@ -43,33 +43,33 @@
     "read_more": "Read more",
 
     "hero": {
-      "title": "Industrial Solutions for Energy",
-      "description": "Your source for industrial supply and project solutions, delivering dependable mechanical, electrical, and energy equipment to markets worldwide"
+      "title": "Equipment for Energy & Industry",
+      "description": "We find, check and deliver the electrical, mechanical and process equipment your project needs, wherever it is built"
     },
 
     "slides": {
       "slide_1": {
-        "title_1": "Powering Industry",
-        "title_2": "Connecting Infrastructure",
-        "description": "High-quality electrical and mechanical equipment tailored for energy and process sectors worldwide",
+        "title_1": "Equipment That Works",
+        "title_2": "Projects That Deliver",
+        "description": "Electrical and mechanical equipment selected for energy, utilities and process plants, matched to your specification",
         "button": "Read more"
       },
       "slide_2": {
-        "title_1": "Uncompromising Quality",
-        "title_2": "Verified at the Source",
-        "description": "Rigorous factory audits and on-site inspections to guarantee that every piece of equipment meets strict international standards before delivery",
+        "title_1": "Checked at the Factory",
+        "title_2": "Before It Ships",
+        "description": "Audits, production monitoring and pre-shipment inspections confirm that every item meets the agreed standards before it leaves the factory",
         "button": "Read more"
       },
       "slide_3": {
-        "title_1": "Your Trusted Partner",
-        "title_2": "in Industrial Solutions",
-        "description": "Your source for industrial supply and project solutions, delivering dependable mechanical, electrical, and energy equipment to markets worldwide",
+        "title_1": "One Partner",
+        "title_2": "From Enquiry to Delivery",
+        "description": "We take care of sourcing, documentation and logistics, so your team can stay focused on building and running the plant",
         "button": "Read more"
       },
       "slide_4": {
-        "title_1": "Ready to Discuss",
-        "title_2": "Your Next Project?",
-        "description": "Get in touch with our expert team to receive competitive sourcing, technical consultation, or tailor-made industrial solutions for your enterprise",
+        "title_1": "Planning a New",
+        "title_2": "Industrial Project?",
+        "description": "Tell us what you need. Our engineers will come back with suitable suppliers, a clear quotation and practical technical advice",
         "button": " Contact Us Now"
       },
       "aria_prev": "Previous slide",
@@ -78,26 +78,26 @@
 
     "our_mission": {
       "title": "Our mission",
-      "text_1": "At Industrial Co., we help manufacturers, utilities, and engineering contractors keep their projects moving with dependable equipment and coordinated project solutions. We handle sourcing, technical guidance, and project coordination for demanding industrial applications. Our work rests on four strategic pillars:",
+      "text_1": "Industrial Co. exists to make equipment supply predictable. Plant owners, utilities and EPC contractors come to us when they need the right equipment on time and to specification, without managing dozens of suppliers themselves. Four principles guide how we work:",
       "argument_1": {
-        "lead": "Trusted Manufacturing Network",
-        "text": "We cooperate exclusively with carefully selected manufacturers and highly qualified technical specialists who meet international quality standards. Every supplier is thoroughly evaluated to ensure reliability, performance, and long-term consistency."
+        "lead": "Qualified Manufacturers Only",
+        "text": "Before a manufacturer joins our network, we review its production capacity, quality system and track record. We only propose suppliers we would be ready to visit together with our clients, and we keep monitoring them project after project."
       },
       "argument_2": {
-        "lead": "Operational Excellence & Compliance",
-        "text": "Every solution we deliver complies with international standards and project-specific technical requirements. We ensure full documentation, quality control, and strict compliance throughout the entire supply process."
+        "lead": "Standards and Documentation",
+        "text": "Equipment is checked against the project specification and the applicable international standards. Test reports, certificates and manuals are collected and delivered with the goods, so handover is fast and audits are simple."
       },
       "argument_3": {
-        "lead": "Customer-Focused Partnership",
-        "text": "We believe successful projects are built on long-term relationships. By offering commercial flexibility, transparent communication, and dedicated after-sales assistance, we become a reliable partner rather than simply a supplier."
+        "lead": "Clear Communication",
+        "text": "Each client has one contact person who follows the order from quotation to delivery. We share progress openly, flag risks early and look for practical solutions when plans change."
       },
       "argument_4": {
-        "lead": "Extended Warranty & Lifecycle Support",
-        "text": "Our commitment continues after delivery. Through extended warranty options, technical assistance, and long-term product support, we help our customers maximize equipment reliability and reduce operational risks throughout the asset lifecycle."
+        "lead": "Support for the Whole Lifecycle",
+        "text": "Delivery is not the end of our job. We handle warranty claims, organise technical assistance and supply spare parts for years, helping clients keep their equipment reliable and their downtime low."
       },
-      "text_2": "By adapting to changing market needs, Industrial Co. aims to remain a solid foundation for energy, infrastructure, water treatment, mining, and process industries and a dependable long-term partner for industrial projects everywhere.",
+      "text_2": "We grow together with our clients' needs. Energy, infrastructure, water, mining and process industries rely on us as a steady supply partner, and we intend to keep earning that trust on every new project.",
 
-      "mobile_text": "At Industrial Co., we help manufacturers, utilities, and engineering contractors keep their projects moving with dependable equipment and coordinated project solutions. We handle sourcing, technical guidance, and project coordination for demanding industrial applications.",
+      "mobile_text": "Industrial Co. exists to make equipment supply predictable. Plant owners, utilities and EPC contractors come to us when they need the right equipment on time and to specification, without managing dozens of suppliers themselves.",
 
       "image_alt": "Industrial factory"
     },
@@ -105,19 +105,19 @@
     "why_choose_us": {
       "title": "Why choose us",
       "argument_1": {
-        "title_1": "Verified Global",
-        "title_2": "Supplier Network",
-        "description": "Carefully selected manufacturers and trusted technical partners across Europe and Asia."
+        "title_1": "Qualified",
+        "title_2": "Manufacturer Network",
+        "description": "Manufacturers and technical partners in Europe and Asia, audited before we work with them."
       },
       "argument_2": {
-        "title_1": "Sub-EPC &",
-        "title_2": "Procurement Solutions",
-        "description": "Complete equipment sourcing, sub-EPC services, and project procurement for industrial projects."
+        "title_1": "EPC Packages &",
+        "title_2": "Project Procurement",
+        "description": "Equipment packages, sub-EPC support and procurement services for industrial and energy projects."
       },
       "argument_3": {
-        "title_1": "Extended Warranty",
-        "title_2": "& After-Sales Support",
-        "description": "Extended warranty options, technical assistance, and long-term customer support."
+        "title_1": "Warranty",
+        "title_2": "& Lifecycle Support",
+        "description": "Warranty management, technical assistance and spare parts long after delivery."
       }
     },
 
@@ -146,27 +146,27 @@
     "title": "Services",
     "service_1": {
       "title": "International Procurement",
-      "description": "Industrial Co. provides comprehensive international procurement services for industrial, electrical, mechanical, and energy-sector equipment. We work with a global network of qualified manufacturers and suppliers to identify the most suitable solutions for each project. We manage supplier selection, commercial negotiations, and contract coordination to ensure the best value for our clients. Our focus is on quality, reliability, and compliance with international standards. We support clients throughout the entire process, from initial request to final delivery."
+      "description": "When a project needs electrical, mechanical or energy equipment, we look for it across our international network of qualified manufacturers. We compare technical offers, negotiate prices and terms, and prepare contracts that protect our clients. Every supplier we propose has been checked for quality and compliance. One team follows the order from the first enquiry to the final delivery, so our clients always know where their equipment is."
     },
     "service_2": {
       "title": "EPC Subcontracting",
-      "description": "We provide reliable subcontracting support for EPC contractors by supplying equipment, coordinating manufacturers, managing technical requirements, and ensuring timely project execution. Our team works closely with clients and partners to deliver efficient procurement solutions while maintaining quality, compliance, and transparent communication throughout every stage of the project."
+      "description": "EPC contractors use us as an extension of their procurement team. We supply equipment packages, coordinate manufacturers, follow technical requirements and keep deliveries in line with the construction schedule. Regular updates and clear documentation make it easy to integrate our scope into the wider project."
     },
     "service_3": {
       "title": "Supplier Qualification",
-      "description": "Supplier qualification is essential to ensure successful project execution. We evaluate manufacturing capabilities, quality systems, certifications, and operational performance of partners. We verify compliance with international standards and project-specific requirements. This structured approach reduces procurement risks and improves supply chain reliability. Clients gain access to trusted suppliers and long-term sourcing partnerships."
+      "description": "A project is only as reliable as its suppliers. We assess production capacity, quality management systems, certifications and past performance before a manufacturer is approved. Each supplier is checked against international standards and the specific requirements of the project. This lowers procurement risk and gives clients access to partners they can rely on for years."
     },
     "service_4": {
       "title": "Factory Audits and Inspections",
-      "description": "We organize factory audits, production monitoring, and quality inspections to ensure compliance with project requirements. We review manufacturing processes, quality systems, documentation, and finished products. Detailed reporting provides full transparency throughout the production cycle. Early detection of issues helps avoid delays, non-conformities, and additional costs. We cooperate with manufacturers and independent inspectors when required."
+      "description": "We visit factories to audit production, follow manufacturing progress and inspect equipment before it ships. Processes, quality records, documentation and finished products are reviewed against the project requirements. Clear inspection reports keep clients informed at every stage. Finding problems early prevents delays, non-conformities and unexpected costs. Where needed, we work alongside independent inspection bodies."
     },
     "service_5": {
       "title": "Industrial Project Supply",
-      "description": "We deliver complete supply solutions for industrial projects by sourcing high-quality equipment from verified manufacturers worldwide. From supplier selection and commercial negotiations to logistics, documentation, and after-sales support, we ensure a seamless procurement process tailored to each project’s technical and commercial requirements."
+      "description": "We supply complete equipment scopes for industrial projects, sourced from verified manufacturers around the world. Supplier selection, commercial negotiation, logistics, export documentation and after-sales care are handled by one team, and every supply plan is built around the technical and commercial needs of the project."
     },
     "service_6": {
       "title": "Warranty and After-Sales Support",
-      "description": "Our support continues after equipment delivery is completed. We manage warranty claims, technical assistance, and communication with manufacturers. We support spare parts supply and resolution of operational issues. We maintain close coordination between clients and suppliers to ensure effective responses. After-sales support ensures long-term reliability and customer satisfaction."
+      "description": "Our work continues once the equipment is installed. We manage warranty claims, arrange technical assistance and handle communication with the manufacturers. Spare parts and operational issues are dealt with quickly. Close coordination between client and supplier means faster answers and fewer surprises. Good after-sales service keeps equipment running reliably for the long term."
     }
   },
 
@@ -174,44 +174,44 @@
     "title": "Products & Solutions",
     "product_1": {
       "title": "Electrical Equipment",
-      "text": "Comprehensive power distribution solutions, from high-voltage transformers and switchgears to robust cabling, built for maximum grid safety and efficiency.",
-      "description": "We supply a complete range of electrical equipment for stable and safe energy distribution in industrial and infrastructure projects. Our portfolio includes transformers, switchgear, circuit breakers, protection relays, substation equipment, and power cables. Each item is sourced from qualified manufacturers and selected to match the technical and environmental requirements of the project. We ensure full compliance with international standards for safety, efficiency, and long-term reliability. From medium-voltage distribution to complete substation packages, we support clients from specification through delivery."
+      "text": "Transformers, switchgear, protection systems and power cables for safe, efficient power distribution in industrial plants and substations.",
+      "description": "Our electrical range covers everything needed to distribute power safely in industrial and infrastructure projects: power and distribution transformers, switchgear, circuit breakers, protection relays, substation equipment and cables. Every item comes from a qualified manufacturer and is chosen to suit the technical and environmental conditions of the site. All equipment complies with the relevant international safety and efficiency standards. We support clients from the first specification to delivery, whether they need a single panel or a complete substation package."
     },
 
     "product_2": {
       "title": "Rotating Equipment",
-      "text": "High-performance electric motors, generators, and heavy-duty gearboxes engineered to ensure uninterrupted operation in demanding industrial environments.",
-      "description": "We provide rotating equipment engineered for durability and efficiency in continuous, heavy-duty industrial operation. Our range covers electric motors, generators, gearboxes, and variable frequency drive (VFD) systems for a wide variety of applications. Every unit is selected to deliver stable mechanical performance, energy efficiency, and minimal downtime under demanding loads. We work with trusted manufacturers to match each machine to the exact power, speed, and duty requirements of the process. Reliable rotating equipment keeps critical operations running and reduces the total cost of ownership across the equipment lifecycle."
+      "text": "Electric motors, generators, gearboxes and drives built for continuous duty and long service life in heavy industrial environments.",
+      "description": "We supply rotating equipment designed for long, continuous operation under heavy loads. The range includes electric motors, generators, gearboxes and variable frequency drives for many types of applications. Each machine is selected for stable performance, good energy efficiency and minimal downtime. Together with our manufacturing partners, we match power, speed and duty cycle to the exact needs of the process. Well-chosen rotating equipment keeps production running and lowers the total cost of ownership over the years."
     },
 
     "product_3": {
       "title": "Industrial Spare Parts & OEM Supply",
-      "text": "Rapid and reliable procurement of original equipment manufacturer (OEM) parts and critical components to minimize downtime across your facility.",
-      "description": "We provide fast, reliable access to original spare parts and critical components that keep industrial plants running without interruption. Through our network of OEM and qualified suppliers, we source both routine consumables and hard-to-find components across multiple equipment brands. Our procurement process prioritizes authenticity, quality, and delivery speed to minimize costly production stoppages. We support clients with parts identification, availability checks, and coordinated logistics for urgent requirements. Dependable spare-parts supply extends equipment life and protects long-term operational reliability."
+      "text": "Fast sourcing of original OEM spare parts and critical components, so planned and unplanned stops stay as short as possible.",
+      "description": "Plants cannot wait for parts. We provide quick access to original spare parts and critical components through our network of OEM and qualified suppliers. We source both everyday consumables and rare components for many equipment brands. Authenticity, quality and delivery time are the priorities of our procurement process. We help clients identify parts, check availability and organise urgent shipments. A reliable spare-parts supply extends equipment life and protects production."
     },
 
     "product_4": {
       "title": "Process Equipment",
-      "text": "Advanced flow control and instrumentation systems, including precision pumps, compressors, and smart actuators for optimized process management.",
-      "description": "We deliver advanced process equipment that improves the accuracy, efficiency, and safety of industrial operations. Our offering includes pumps, compressors, valves, actuators, and instrumentation for precise control of fluids and processes. Each solution is selected to perform reliably within the specific pressures, temperatures, and media of the application. We coordinate with leading manufacturers to ensure compatibility, compliance, and consistent quality across the full process line. Well-matched process equipment enhances productivity and supports stable, repeatable operation across many sectors."
+      "text": "Pumps, compressors, valves, actuators and instrumentation for accurate, efficient and safe control of industrial processes.",
+      "description": "Our process equipment helps plants run more accurately, efficiently and safely. We offer pumps, compressors, valves, actuators and instrumentation for precise control of fluids and processes. Each solution is chosen for the pressures, temperatures and media of the actual application. We work with experienced manufacturers to guarantee compatibility, compliance and consistent quality along the whole process line. The right process equipment improves productivity and keeps operations stable and repeatable."
     },
 
     "product_5": {
       "title": "Integrated EPC Supply",
-      "text": "Complete equipment sourcing, sub-EPC support, and project procurement for EPC contractors and industrial projects.",
-      "description": "Industrial Co. provides integrated EPC supply solutions, acting as a single procurement partner for engineering, procurement, and construction projects. We source and coordinate complete equipment packages — electrical, rotating, process, and auxiliary systems — from a global network of qualified manufacturers. From technical evaluation and commercial negotiation to expediting, logistics, and documentation, we manage the full supply scope so contractors can focus on execution. Our sub-EPC support reduces procurement complexity and controls cost and schedule risk, ensuring every package meets project specifications. We deliver reliable, on-time supply for industrial, energy, and infrastructure projects worldwide."
+      "text": "Complete equipment packages, sub-EPC support and procurement services for EPC contractors and industrial projects.",
+      "description": "Industrial Co. acts as a single procurement partner for engineering, procurement and construction projects. We source and coordinate complete equipment packages, from electrical and rotating equipment to process and auxiliary systems, through our international network of qualified manufacturers. Technical evaluation, negotiation, expediting, logistics and documentation are all managed by us, so contractors can concentrate on construction. Our sub-EPC support simplifies procurement and keeps cost and schedule under control. Every package is delivered to specification and on time, for industrial, energy and infrastructure projects."
     }
   },
 
   "about": {
     "title": "About us",
     "description_title": "Industrial Co.",
-    "description_1": "Industrial Co. is an industrial supply and engineering support business focused on sourcing, distributing, and delivering mechanical, electrical, and energy-sector equipment to customers at home and abroad.",
-    "description_2": "We work with manufacturing plants, utilities, engineering contractors, and infrastructure teams, offering dependable equipment, practical technical advice, and well-organised supply management. A broad base of manufacturers lets us shape solutions for energy, oil & gas, mining, water treatment, rail, and general industry.",
-    "description_3": "We pair technical know-how with flexible terms and attentive service, so we can stay with a project from the first question through delivery and after-sales care.",
-    "description_4": "We aim to earn lasting relationships by offering solutions that work, competitive sourcing, and professional support at every project stage.",
-    "image_alt_1": "Industrial Co. office",
-    "image_alt_2": "Industrial Co. office interior"
+    "description_1": "Industrial Co. is an industrial supply company that sources, checks and delivers mechanical, electrical and energy equipment for customers in Italy and abroad.",
+    "description_2": "Our clients include manufacturing plants, utilities, EPC contractors and infrastructure operators. A wide network of manufacturers lets us put together solutions for energy, oil & gas, mining, water treatment, rail and general industry, backed by sound technical advice and careful supply management.",
+    "description_3": "We combine engineering knowledge with flexible commercial terms and personal service, and we stay involved in each project from the first enquiry to delivery and after-sales support.",
+    "description_4": "Our goal is simple: long-term relationships built on solutions that work, fair prices and reliable support at every stage.",
+    "image_alt_1": "Office desk by a window overlooking the city",
+    "image_alt_2": "Minimal white desk with a chair"
   },
 
   "contacts": {
@@ -230,7 +230,7 @@
     },
     "button_description": "Or you can fill out the form",
     "button_text": "Fill out",
-    "image_alt": "Industrial Co. office building",
+    "image_alt": "Modern building against a blue sky",
     "close": "Close form"
   },
 

@@ -1,23 +1,23 @@
 {
   "metadata": {
     "site_title": "Industrial Co. — Attrezzature Industriali e Soluzioni di Progetto",
-    "site_description": "Industrial Co. — fornitore industriale di apparecchiature meccaniche, elettriche ed energetiche affidabili, con supporto completo ai progetti in tutto il mondo.",
-    "home_h1": "Industrial Co. — Attrezzature industriali e soluzioni di progetto",
+    "site_description": "Industrial Co. fornisce apparecchiature elettriche, rotanti e di processo per progetti energetici e industriali, con approvvigionamento, ispezioni e assistenza post-vendita in un unico punto.",
+    "home_h1": "Industrial Co. — Fornitura di apparecchiature e procurement di progetto",
     "about": {
       "title": "Chi siamo",
-      "description": "Scopri Industrial Co., fornitore industriale di apparecchiature meccaniche, elettriche ed energetiche con supporto completo ai progetti in tutto il mondo."
+      "description": "Chi siamo: Industrial Co. mette in contatto le aziende industriali con produttori qualificati e gestisce la fornitura dalla prima richiesta alla consegna."
     },
     "services": {
       "title": "Servizi",
-      "description": "I servizi di Industrial Co.: rigorosi audit di fabbrica, ispezioni in loco, approvvigionamento competitivo e consulenza tecnica per apparecchiature industriali in tutto il mondo."
+      "description": "Approvvigionamento, subappalto EPC, qualifica dei fornitori, ispezioni in fabbrica, forniture di progetto e assistenza in garanzia di Industrial Co."
     },
     "products": {
       "title": "Prodotti e Soluzioni",
-      "description": "Scopri la gamma Industrial Co. di apparecchiature meccaniche, elettriche ed energetiche di alta qualità e soluzioni industriali su misura."
+      "description": "Apparecchiature elettriche, rotanti e di processo, ricambi OEM e pacchetti EPC completi forniti da Industrial Co. per progetti industriali."
     },
     "contacts": {
       "title": "Contatti",
-      "description": "Contatta Industrial Co. a Milano, Italia, per approvvigionamento industriale, consulenza tecnica e soluzioni di apparecchiature su misura."
+      "description": "Contatta Industrial Co. a Milano per parlare di approvvigionamento, preventivi o supporto tecnico per il tuo prossimo progetto industriale."
     }
   },
 
@@ -43,33 +43,33 @@
     "read_more": "Scopri di più",
 
     "hero": {
-      "title": "Soluzioni Industriali per l’Energia",
-      "description": "Il punto di riferimento per forniture industriali e soluzioni di progetto, con apparecchiature meccaniche, elettriche ed energetiche affidabili per i mercati di tutto il mondo"
+      "title": "Apparecchiature per Energia e Industria",
+      "description": "Troviamo, verifichiamo e consegniamo le apparecchiature elettriche, meccaniche e di processo di cui il tuo progetto ha bisogno, ovunque venga realizzato"
     },
 
     "slides": {
       "slide_1": {
-        "title_1": "Alimentiamo l'Industria",
-        "title_2": "Connettiamo le Infrastrutture",
-        "description": "Apparecchiature elettriche e meccaniche di alta qualità, progettate su misura per i settori dell'energia e di processo in tutto il mondo",
+        "title_1": "Apparecchiature Affidabili",
+        "title_2": "Progetti che Funzionano",
+        "description": "Apparecchiature elettriche e meccaniche scelte per energia, utility e impianti di processo, conformi alle tue specifiche",
         "button": "Scopri di più"
       },
       "slide_2": {
-        "title_1": "Qualità Senza Compromessi",
-        "title_2": "Verificata alla Fonte",
-        "description": "Rigorosi audit di fabbrica e ispezioni in loco per garantire che ogni singola apparecchiatura rispetti i più severi standard internazionali prima della consegna",
+        "title_1": "Controllate in Fabbrica",
+        "title_2": "Prima della Spedizione",
+        "description": "Audit, monitoraggio della produzione e ispezioni pre-spedizione confermano che ogni articolo rispetta gli standard concordati prima di lasciare la fabbrica",
         "button": "Scopri di più"
       },
       "slide_3": {
-        "title_1": "Il Tuo Partner di Fiducia",
-        "title_2": "nelle Soluzioni Industriali",
-        "description": "Il punto di riferimento per forniture industriali e soluzioni di progetto, con apparecchiature meccaniche, elettriche ed energetiche affidabili per i mercati di tutto il mondo",
+        "title_1": "Un Solo Partner",
+        "title_2": "dalla Richiesta alla Consegna",
+        "description": "Ci occupiamo di approvvigionamento, documentazione e logistica, così il tuo team può concentrarsi sulla costruzione e sulla gestione dell'impianto",
         "button": "Scopri di più"
       },
       "slide_4": {
-        "title_1": "Pronto a Parlare",
-        "title_2": "del Tuo Prossimo Progetto?",
-        "description": "Mettiti in contatto con il nostro team di esperti per ricevere quotazioni competitive, consulenza tecnica o soluzioni industriali su misura per la tua impresa",
+        "title_1": "Stai Pianificando",
+        "title_2": "un Nuovo Progetto?",
+        "description": "Raccontaci di cosa hai bisogno. I nostri tecnici ti proporranno i fornitori adatti, un preventivo chiaro e consigli tecnici concreti",
         "button": "Contattaci Ora"
       },
       "aria_prev": "Slide precedente",
@@ -78,26 +78,26 @@
 
     "our_mission": {
       "title": "La nostra missione",
-      "text_1": "In Industrial Co. aiutiamo aziende manifatturiere, utility e società di ingegneria a far avanzare i propri progetti con apparecchiature affidabili e soluzioni coordinate. Curiamo approvvigionamento, consulenza tecnica e coordinamento per applicazioni industriali impegnative. Il nostro lavoro poggia su quattro pilastri strategici:",
+      "text_1": "Industrial Co. nasce per rendere prevedibile la fornitura di apparecchiature. Proprietari di impianti, utility e contractor EPC si rivolgono a noi quando hanno bisogno dell'attrezzatura giusta, nei tempi e secondo specifica, senza dover gestire decine di fornitori. Il nostro lavoro segue quattro principi:",
       "argument_1": {
-        "lead": "Rete di Produzione Affidabile",
-        "text": "Collaboriamo esclusivamente con produttori accuratamente selezionati e specialisti tecnici altamente qualificati che soddisfano gli standard di qualità internazionali. Ogni fornitore viene valutato approfonditamente per garantire affidabilità, prestazioni e costanza a lungo termine."
+        "lead": "Solo Produttori Qualificati",
+        "text": "Prima che un produttore entri nella nostra rete, valutiamo capacità produttiva, sistema qualità e referenze. Proponiamo solo fornitori che saremmo pronti a visitare insieme ai nostri clienti e continuiamo a monitorarli progetto dopo progetto."
       },
       "argument_2": {
-        "lead": "Eccellenza Operativa e Conformità",
-        "text": "Ogni soluzione che forniamo rispetta gli standard internazionali e i requisiti tecnici specifici del progetto. Garantiamo documentazione completa, controllo qualità e rigorosa conformità durante l'intero processo di fornitura."
+        "lead": "Standard e Documentazione",
+        "text": "Le apparecchiature vengono verificate rispetto alla specifica di progetto e agli standard internazionali applicabili. Rapporti di prova, certificati e manuali vengono raccolti e consegnati con la merce, per un passaggio di consegne rapido e audit semplici."
       },
       "argument_3": {
-        "lead": "Partnership incentrata sul Cliente",
-        "text": "Crediamo che i progetti di successo si costruiscano su relazioni a lungo termine. Offrendo flessibilità commerciale, comunicazione trasparente e assistenza post-vendita dedicata, diventiamo un partner affidabile e non semplicemente un fornitore."
+        "lead": "Comunicazione Chiara",
+        "text": "Ogni cliente ha un unico referente che segue l'ordine dal preventivo alla consegna. Condividiamo apertamente l'avanzamento, segnaliamo i rischi per tempo e cerchiamo soluzioni pratiche quando i piani cambiano."
       },
       "argument_4": {
-        "lead": "Garanzia Estesa e Supporto per il Ciclo di Vita",
-        "text": "Il nostro impegno continua dopo la consegna. Attraverso opzioni di garanzia estesa, assistenza tecnica e supporto a lungo termine dei prodotti, aiutiamo i nostri clienti a massimizzare l'affidabilità delle apparecchiature e a ridurre i rischi operativi durante l'intero ciclo di vita degli asset."
+        "lead": "Supporto per l'Intero Ciclo di Vita",
+        "text": "La consegna non è la fine del nostro lavoro. Gestiamo le richieste in garanzia, organizziamo l'assistenza tecnica e forniamo ricambi per anni, aiutando i clienti a mantenere le apparecchiature affidabili e i fermi al minimo."
       },
-      "text_2": "Adattandosi alle nuove esigenze del mercato, Industrial Co. punta a restare una base solida per i settori dell'energia, delle infrastrutture, del trattamento delle acque, minerario e di processo, e un partner affidabile nel lungo periodo per i progetti industriali ovunque.",
+      "text_2": "Cresciamo insieme alle esigenze dei nostri clienti. Energia, infrastrutture, acqua, miniere e industria di processo contano su di noi come partner di fornitura stabile, e vogliamo continuare a meritare questa fiducia in ogni nuovo progetto.",
 
-      "mobile_text": "In Industrial Co. aiutiamo aziende manifatturiere, utility e società di ingegneria a far avanzare i propri progetti con apparecchiature affidabili e soluzioni coordinate. Curiamo approvvigionamento, consulenza tecnica e coordinamento per applicazioni industriali impegnative.",
+      "mobile_text": "Industrial Co. nasce per rendere prevedibile la fornitura di apparecchiature. Proprietari di impianti, utility e contractor EPC si rivolgono a noi quando hanno bisogno dell'attrezzatura giusta, nei tempi e secondo specifica, senza dover gestire decine di fornitori.",
 
       "image_alt": "Stabilimento industriale"
     },
@@ -105,19 +105,19 @@
     "why_choose_us": {
       "title": "Perché scegliere noi",
       "argument_1": {
-        "title_1": "Rete Globale di",
-        "title_2": "Fornitori Verificati",
-        "description": "Produttori accuratamente selezionati e partner tecnici di fiducia in tutta Europa e Asia."
+        "title_1": "Rete di Produttori",
+        "title_2": "Qualificati",
+        "description": "Produttori e partner tecnici in Europa e in Asia, verificati prima di iniziare a collaborare."
       },
       "argument_2": {
-        "title_1": "Soluzioni Sub-EPC e",
-        "title_2": "di Approvvigionamento",
-        "description": "Approvvigionamento completo di apparecchiature, servizi sub-EPC e procurement di progetto per progetti industriali."
+        "title_1": "Pacchetti EPC e",
+        "title_2": "Procurement di Progetto",
+        "description": "Pacchetti di apparecchiature, supporto sub-EPC e servizi di procurement per progetti industriali ed energetici."
       },
       "argument_3": {
-        "title_1": "Garanzia Estesa",
-        "title_2": "e Assistenza Post-Vendita",
-        "description": "Opzioni di garanzia estesa, assistenza tecnica e supporto clienti a lungo termine."
+        "title_1": "Garanzia e Supporto",
+        "title_2": "per Tutto il Ciclo di Vita",
+        "description": "Gestione della garanzia, assistenza tecnica e ricambi anche molto dopo la consegna."
       }
     },
 
@@ -146,27 +146,27 @@
     "title": "Servizi",
     "service_1": {
       "title": "Approvvigionamento Internazionale",
-      "description": "Industrial Co. offre servizi completi di approvvigionamento internazionale per apparecchiature industriali, elettriche, meccaniche e del settore energetico. Collaboriamo con una rete globale di produttori e fornitori qualificati per individuare le soluzioni più adatte a ciascun progetto. Gestiamo la selezione dei fornitori, le negoziazioni commerciali e il coordinamento contrattuale per garantire il miglior valore ai clienti. Ci concentriamo su qualità, affidabilità e conformità agli standard internazionali. Supportiamo i clienti in tutte le fasi del processo, dalla richiesta iniziale fino alla consegna finale."
+      "description": "Quando un progetto richiede apparecchiature elettriche, meccaniche o per l'energia, le cerchiamo nella nostra rete internazionale di produttori qualificati. Confrontiamo le offerte tecniche, negoziamo prezzi e condizioni e prepariamo contratti che tutelano i nostri clienti. Ogni fornitore proposto è stato verificato per qualità e conformità. Un unico team segue l'ordine dalla prima richiesta alla consegna finale, così i clienti sanno sempre dove si trovano le loro apparecchiature."
     },
     "service_2": {
       "title": "Subappalto EPC",
-      "description": "Offriamo un supporto affidabile in subappalto ai contraenti EPC, fornendo apparecchiature, coordinando i produttori, gestendo i requisiti tecnici e garantendo un'esecuzione puntuale del progetto. Il nostro team collabora a stretto contatto con clienti e partner per offrire soluzioni di approvvigionamento efficienti, mantenendo qualità, conformità e comunicazione trasparente in ogni fase del progetto."
+      "description": "I contractor EPC ci considerano un'estensione del loro ufficio acquisti. Forniamo pacchetti di apparecchiature, coordiniamo i produttori, seguiamo i requisiti tecnici e allineiamo le consegne al programma di costruzione. Aggiornamenti regolari e documentazione chiara rendono semplice integrare il nostro scopo di fornitura nel progetto."
     },
     "service_3": {
       "title": "Qualificazione dei Fornitori",
-      "description": "La qualificazione dei fornitori è essenziale per garantire il successo dei progetti. Valutiamo capacità produttive, sistemi di qualità, certificazioni e prestazioni operative dei partner. Verifichiamo la conformità agli standard internazionali e ai requisiti specifici del progetto. Questo processo riduce i rischi di approvvigionamento e migliora l’affidabilità della supply chain. I clienti ottengono accesso a fornitori affidabili e relazioni di lungo periodo."
+      "description": "Un progetto è affidabile quanto i suoi fornitori. Prima di approvare un produttore valutiamo capacità produttiva, sistemi di gestione della qualità, certificazioni e risultati passati. Ogni fornitore viene verificato rispetto agli standard internazionali e ai requisiti specifici del progetto. Questo riduce i rischi di approvvigionamento e offre ai clienti partner su cui contare per anni."
     },
     "service_4": {
       "title": "Audit e Ispezioni di Fabbrica",
-      "description": "Organizziamo audit di fabbrica, monitoraggio della produzione e ispezioni di qualità per garantire la conformità ai requisiti di progetto. Controlliamo processi produttivi, sistemi di qualità, documentazione e prodotti finiti. Forniamo report dettagliati per garantire trasparenza durante tutto il ciclo produttivo. L’identificazione precoce di problemi riduce ritardi, non conformità e costi aggiuntivi. Collaboriamo con produttori e ispettori indipendenti quando necessario."
+      "description": "Visitiamo le fabbriche per verificare la produzione, seguire l'avanzamento e ispezionare le apparecchiature prima della spedizione. Processi, registrazioni di qualità, documentazione e prodotti finiti vengono controllati rispetto ai requisiti del progetto. Rapporti di ispezione chiari tengono informati i clienti in ogni fase. Individuare i problemi in anticipo evita ritardi, non conformità e costi imprevisti. Quando serve, collaboriamo con enti di ispezione indipendenti."
     },
     "service_5": {
       "title": "Fornitura per Progetti Industriali",
-      "description": "Forniamo soluzioni di fornitura complete per progetti industriali, reperendo apparecchiature di alta qualità da produttori verificati in tutto il mondo. Dalla selezione dei fornitori e dalle negoziazioni commerciali alla logistica, alla documentazione e all'assistenza post-vendita, garantiamo un processo di approvvigionamento fluido e su misura per i requisiti tecnici e commerciali di ogni progetto."
+      "description": "Forniamo scopi di fornitura completi per progetti industriali, con apparecchiature di produttori verificati in tutto il mondo. Selezione dei fornitori, negoziazione commerciale, logistica, documentazione per l'export e assistenza post-vendita sono gestite da un unico team, e ogni piano di fornitura è costruito sulle esigenze tecniche e commerciali del progetto."
     },
     "service_6": {
       "title": "Garanzia e Assistenza Post-Vendita",
-      "description": "Il nostro supporto continua anche dopo la consegna delle apparecchiature. Gestiamo richieste di garanzia, assistenza tecnica e comunicazione con i produttori. Supportiamo la fornitura di ricambi e la risoluzione rapida dei problemi operativi. Manteniamo un contatto costante tra clienti e fornitori per garantire risposte efficaci. L’assistenza post-vendita assicura affidabilità e soddisfazione a lungo termine."
+      "description": "Il nostro lavoro continua dopo l'installazione. Gestiamo le richieste in garanzia, organizziamo l'assistenza tecnica e curiamo la comunicazione con i produttori. Ricambi e problemi operativi vengono affrontati rapidamente. Uno stretto coordinamento tra cliente e fornitore significa risposte più rapide e meno sorprese. Un buon servizio post-vendita mantiene le apparecchiature affidabili nel lungo periodo."
     }
   },
 
@@ -174,44 +174,44 @@
     "title": "Prodotti e Soluzioni",
     "product_1": {
       "title": "Apparecchiature Elettriche",
-      "text": "Soluzioni complete per la distribuzione dell'energia, dai trasformatori ad alta tensione e quadri elettrici ai cavi robusti, progettate per la massima sicurezza ed efficienza della rete.",
-      "description": "Forniamo una gamma completa di apparecchiature elettriche per una distribuzione energetica stabile e sicura nei progetti industriali e infrastrutturali. Il nostro portafoglio comprende trasformatori, quadri elettrici, interruttori, relè di protezione, apparecchiature per sottostazioni e cavi di potenza. Ogni componente proviene da produttori qualificati ed è selezionato in base ai requisiti tecnici e ambientali del progetto. Garantiamo la piena conformità agli standard internazionali di sicurezza, efficienza e affidabilità a lungo termine. Dalla distribuzione in media tensione ai pacchetti completi per sottostazioni, supportiamo i clienti dalla specifica fino alla consegna."
+      "text": "Trasformatori, quadri elettrici, sistemi di protezione e cavi per una distribuzione dell'energia sicura ed efficiente in impianti industriali e sottostazioni.",
+      "description": "La nostra gamma elettrica copre tutto ciò che serve per distribuire energia in sicurezza in progetti industriali e infrastrutturali: trasformatori di potenza e distribuzione, quadri, interruttori, relè di protezione, apparecchiature per sottostazioni e cavi. Ogni articolo proviene da un produttore qualificato ed è scelto in base alle condizioni tecniche e ambientali del sito. Tutte le apparecchiature rispettano gli standard internazionali di sicurezza ed efficienza. Seguiamo i clienti dalla prima specifica alla consegna, che si tratti di un singolo quadro o di una sottostazione completa."
     },
 
     "product_2": {
       "title": "Apparecchiature Rotanti",
-      "text": "Motori elettrici, generatori e riduttori per impieghi gravosi ad alte prestazioni, progettati per garantire un funzionamento ininterrotto in ambienti industriali esigenti.",
-      "description": "Forniamo apparecchiature rotanti progettate per durata ed efficienza in un funzionamento industriale continuo e gravoso. La nostra gamma comprende motori elettrici, generatori, riduttori e sistemi con azionamento a frequenza variabile (VFD) per le più diverse applicazioni. Ogni unità è selezionata per garantire prestazioni meccaniche stabili, efficienza energetica e minimi fermi impianto anche sotto carichi elevati. Collaboriamo con produttori affidabili per abbinare ogni macchina ai requisiti esatti di potenza, velocità e servizio del processo. Apparecchiature rotanti affidabili mantengono operative le attività critiche e riducono il costo totale lungo l’intero ciclo di vita."
+      "text": "Motori elettrici, generatori, riduttori e azionamenti progettati per il servizio continuo e una lunga durata in ambienti industriali gravosi.",
+      "description": "Forniamo macchine rotanti progettate per funzionare a lungo e in continuo sotto carichi elevati. La gamma comprende motori elettrici, generatori, riduttori e inverter per molti tipi di applicazione. Ogni macchina è scelta per prestazioni stabili, buona efficienza energetica e fermi minimi. Insieme ai nostri partner produttivi adattiamo potenza, velocità e ciclo di lavoro alle esigenze precise del processo. Macchine rotanti ben scelte mantengono attiva la produzione e riducono il costo totale di gestione negli anni."
     },
 
     "product_3": {
       "title": "Ricambi Industriali e Fornitura OEM",
-      "text": "Approvvigionamento rapido e affidabile di ricambi originali (OEM) e componenti critici per ridurre al minimo i fermi impianto nel tuo stabilimento.",
-      "description": "Garantiamo un accesso rapido e affidabile a ricambi originali e componenti critici che mantengono gli impianti industriali in funzione senza interruzioni. Grazie alla nostra rete di produttori OEM e fornitori qualificati, reperiamo sia materiali di consumo sia componenti difficili da trovare per diverse marche di apparecchiature. Il nostro processo di approvvigionamento privilegia autenticità, qualità e rapidità di consegna per ridurre al minimo i costosi fermi produzione. Supportiamo i clienti con identificazione dei ricambi, verifica della disponibilità e logistica coordinata per le esigenze urgenti. Una fornitura affidabile di ricambi prolunga la vita degli impianti e protegge l’affidabilità operativa nel tempo."
+      "text": "Approvvigionamento rapido di ricambi originali OEM e componenti critici, per rendere il più brevi possibile le fermate programmate e impreviste.",
+      "description": "Gli impianti non possono aspettare i ricambi. Offriamo accesso rapido a ricambi originali e componenti critici tramite la nostra rete di fornitori OEM e qualificati. Troviamo sia materiali di consumo quotidiano sia componenti rari per molti marchi di apparecchiature. Autenticità, qualità e tempi di consegna sono le priorità del nostro processo di acquisto. Aiutiamo i clienti a identificare i ricambi, verificarne la disponibilità e organizzare spedizioni urgenti. Una fornitura affidabile di ricambi allunga la vita delle apparecchiature e protegge la produzione."
     },
 
     "product_4": {
       "title": "Apparecchiature di Processo",
-      "text": "Sistemi avanzati di controllo del flusso e strumentazione, tra cui pompe di precisione, compressori e attuatori intelligenti per una gestione ottimizzata dei processi.",
-      "description": "Forniamo apparecchiature di processo avanzate che migliorano la precisione, l’efficienza e la sicurezza delle operazioni industriali. La nostra offerta comprende pompe, compressori, valvole, attuatori e strumentazione per il controllo accurato di fluidi e processi. Ogni soluzione è selezionata per operare in modo affidabile alle specifiche pressioni, temperature e fluidi dell’applicazione. Collaboriamo con produttori leader per garantire compatibilità, conformità e qualità costante lungo l’intera linea di processo. Apparecchiature di processo ben dimensionate aumentano la produttività e assicurano un funzionamento stabile e ripetibile in numerosi settori."
+      "text": "Pompe, compressori, valvole, attuatori e strumentazione per un controllo preciso, efficiente e sicuro dei processi industriali.",
+      "description": "Le nostre apparecchiature di processo aiutano gli impianti a lavorare in modo più preciso, efficiente e sicuro. Offriamo pompe, compressori, valvole, attuatori e strumentazione per il controllo accurato di fluidi e processi. Ogni soluzione è scelta in base a pressioni, temperature e fluidi dell'applicazione reale. Collaboriamo con produttori esperti per garantire compatibilità, conformità e qualità costante lungo tutta la linea di processo. Le apparecchiature giuste migliorano la produttività e rendono le operazioni stabili e ripetibili."
     },
 
     "product_5": {
       "title": "Fornitura EPC Integrata",
-      "text": "Approvvigionamento completo di apparecchiature, supporto sub-EPC e procurement di progetto per contraenti EPC e progetti industriali.",
-      "description": "Industrial Co. offre soluzioni di fornitura EPC integrate, agendo come unico partner di approvvigionamento per progetti di ingegneria, approvvigionamento e costruzione (EPC). Reperiamo e coordiniamo pacchetti completi di apparecchiature — sistemi elettrici, rotanti, di processo e ausiliari — da una rete globale di produttori qualificati. Dalla valutazione tecnica e dalla negoziazione commerciale al sollecito, alla logistica e alla documentazione, gestiamo l'intero ambito di fornitura affinché i contraenti possano concentrarsi sull'esecuzione. Il nostro supporto sub-EPC riduce la complessità dell'approvvigionamento e controlla i rischi di costo e tempistica, garantendo che ogni pacchetto rispetti le specifiche del progetto. Forniamo una fornitura affidabile e puntuale per progetti industriali, energetici e infrastrutturali in tutto il mondo."
+      "text": "Pacchetti completi di apparecchiature, supporto sub-EPC e servizi di procurement per contractor EPC e progetti industriali.",
+      "description": "Industrial Co. è l'unico partner di procurement per progetti di ingegneria, approvvigionamento e costruzione. Troviamo e coordiniamo pacchetti completi di apparecchiature, dalle macchine elettriche e rotanti ai sistemi di processo e ausiliari, attraverso la nostra rete internazionale di produttori qualificati. Valutazione tecnica, negoziazione, expediting, logistica e documentazione sono gestite da noi, così i contractor possono concentrarsi sulla costruzione. Il nostro supporto sub-EPC semplifica gli acquisti e tiene sotto controllo costi e tempi. Ogni pacchetto viene consegnato secondo specifica e nei tempi, per progetti industriali, energetici e infrastrutturali."
     }
   },
 
   "about": {
     "title": "Chi siamo",
     "description_title": "Industrial Co.",
-    "description_1": "Industrial Co. è un'impresa di forniture industriali e supporto tecnico che si occupa di approvvigionamento, distribuzione e consegna di apparecchiature meccaniche, elettriche e per il settore energetico a clienti in Italia e all'estero.",
-    "description_2": "Lavoriamo con impianti produttivi, utility, società di ingegneria e gruppi infrastrutturali, offrendo apparecchiature affidabili, consulenza tecnica concreta e una gestione ordinata delle forniture. Un'ampia base di produttori ci consente di definire soluzioni per energia, oil & gas, estrazione mineraria, trattamento delle acque, ferrovie e industria in genere.",
-    "description_3": "Uniamo competenza tecnica, condizioni flessibili e un servizio attento, così da seguire il progetto dalla prima richiesta fino alla consegna e all'assistenza post-vendita.",
-    "description_4": "Puntiamo a costruire rapporti duraturi offrendo soluzioni che funzionano, un approvvigionamento competitivo e un supporto professionale in ogni fase del progetto.",
-    "image_alt_1": "Ufficio di Industrial Co.",
-    "image_alt_2": "Interno dell'ufficio di Industrial Co."
+    "description_1": "Industrial Co. è un'azienda di forniture industriali che individua, verifica e consegna apparecchiature meccaniche, elettriche ed energetiche a clienti in Italia e all'estero.",
+    "description_2": "Tra i nostri clienti ci sono stabilimenti produttivi, utility, contractor EPC e gestori di infrastrutture. Un'ampia rete di produttori ci permette di costruire soluzioni per energia, oil & gas, miniere, trattamento delle acque, ferrovie e industria in generale, con una solida consulenza tecnica e una gestione attenta delle forniture.",
+    "description_3": "Uniamo competenze ingegneristiche, condizioni commerciali flessibili e un servizio personale, e restiamo coinvolti in ogni progetto dalla prima richiesta alla consegna e all'assistenza post-vendita.",
+    "description_4": "Il nostro obiettivo è semplice: rapporti duraturi basati su soluzioni che funzionano, prezzi corretti e un supporto affidabile in ogni fase.",
+    "image_alt_1": "Scrivania d'ufficio accanto a una finestra sulla città",
+    "image_alt_2": "Scrivania bianca minimalista con sedia"
   },
 
   "contacts": {
@@ -230,7 +230,7 @@
     },
     "button_description": "Oppure puoi compilare il modulo",
     "button_text": "Compila",
-    "image_alt": "Edificio degli uffici di Industrial Co.",
+    "image_alt": "Edificio moderno contro il cielo blu",
     "close": "Chiudi il modulo"
   },
 

@@ -66,3 +66,5 @@ the contact form needs the `EMAIL_*` values to send.
 ## License
 
 [MIT](./LICENSE)
+
+Photos are from [Unsplash](https://unsplash.com) and are used under the [Unsplash License](https://unsplash.com/license).
