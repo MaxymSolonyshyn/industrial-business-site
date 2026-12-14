@@ -3,17 +3,21 @@
 import { useSyncExternalStore } from "react";
 import { useLanguage } from "../language/languageProvider";
 import LocaleLink from "../language/localeLink";
-import { subscribeConsent, hasDecided, setConsent } from "@/lib/consent";
+import { subscribeConsent, isBannerVisible, getConsent, setConsent } from "@/lib/consent";
 
 export default function CookieBanner() {
     const { t } = useLanguage();
 
-    // Server snapshot returns `true` so nothing renders during SSR / first paint
+    // Server snapshot returns `false` so nothing renders during SSR / first paint
     // (no hydration mismatch); useSyncExternalStore re-renders with the real
     // cookie value on the client.
-    const decided = useSyncExternalStore(subscribeConsent, hasDecided, () => true);
+    const visible = useSyncExternalStore(subscribeConsent, isBannerVisible, () => false);
+    const consent = useSyncExternalStore(subscribeConsent, getConsent, () => null);
 
-    if (decided) return null;
+    if (!visible) return null;
+
+    // Marks the earlier choice when the banner is reopened.
+    const current = " ring-2 ring-white ring-offset-2 ring-offset-black";
 
     return (
         <div
@@ -32,13 +36,15 @@ export default function CookieBanner() {
                 <div className="flex flex-row gap-[1vw] whitespace-nowrap mobile:gap-[3vw]">
                     <button
                         onClick={() => setConsent("rejected")}
-                        className="rounded-[0.222vw] border border-white px-[1.3vw] py-[0.8vh] font-roboto text-small-text text-white transition-colors hover:bg-white hover:text-black mobile:flex-1 mobile:rounded-[1.5vw] mobile:px-[4vw] mobile:py-[1.4vh] mobile:text-[4vw]"
+                        aria-pressed={consent ? consent === "rejected" : undefined}
+                        className={`rounded-[0.222vw] border border-white px-[1.3vw] py-[0.8vh] font-roboto text-small-text text-white transition-colors hover:bg-white hover:text-black mobile:flex-1 mobile:rounded-[1.5vw] mobile:px-[4vw] mobile:py-[1.4vh] mobile:text-[4vw]${consent === "rejected" ? current : ""}`}
                     >
                         {t.cookie_banner.reject}
                     </button>
                     <button
                         onClick={() => setConsent("accepted")}
-                        className="rounded-[0.222vw] bg-red px-[1.3vw] py-[0.8vh] font-roboto text-small-text text-white transition-colors hover:bg-secondary-red mobile:flex-1 mobile:rounded-[1.5vw] mobile:px-[4vw] mobile:py-[1.4vh] mobile:text-[4vw]"
+                        aria-pressed={consent ? consent === "accepted" : undefined}
+                        className={`rounded-[0.222vw] bg-red px-[1.3vw] py-[0.8vh] font-roboto text-small-text text-white transition-colors hover:bg-secondary-red mobile:flex-1 mobile:rounded-[1.5vw] mobile:px-[4vw] mobile:py-[1.4vh] mobile:text-[4vw]${consent === "accepted" ? current : ""}`}
                     >
                         {t.cookie_banner.accept}
                     </button>

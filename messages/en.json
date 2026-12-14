@@ -244,6 +244,7 @@
     "capitale_sociale": "Share capital:",
     "capitale_sociale_value": "€ 50.000,00",
 
+    "cookie_settings": "Cookie settings",
     "aria_footer": "Main footer",
     "aria_footer_nav": "Footer navigation"
   },
@@ -273,7 +274,7 @@
     },
     "legal_basis": {
       "title": "Legal Basis",
-      "text": "We process the contact-form data on the basis of your consent (Article 6(1)(a) GDPR), given by ticking the consent box before sending, and our legitimate interest in responding to business enquiries (Article 6(1)(f) GDPR). Analytics cookies are used only on the basis of your separate consent, given through the cookie banner. You may withdraw your consent at any time by deleting the cookies through your browser settings, without affecting the lawfulness of processing carried out before withdrawal."
+      "text": "We process the contact-form data on the basis of your consent (Article 6(1)(a) GDPR), given by ticking the consent box before sending, and our legitimate interest in responding to business enquiries (Article 6(1)(f) GDPR). Analytics cookies are used only on the basis of your separate consent, given through the cookie banner. You may withdraw your consent at any time through \"Cookie settings\" at the bottom of the page or by deleting the cookies in your browser, without affecting the lawfulness of processing carried out before withdrawal."
     },
     "retention": {
       "title": "Data Retention",
@@ -285,7 +286,7 @@
     },
     "cookies": {
       "title": "Cookies",
-      "text": "We use technically necessary cookies required for the site to work, including remembering your language preference and your cookie choice — these do not require consent. With your consent, we also use analytics cookies (Google Analytics) to understand how the site is used. Analytics cookies are loaded only after you accept them in the cookie banner. You can withdraw your consent at any time by deleting the cookies through your browser settings."
+      "text": "We use technically necessary cookies required for the site to work, including remembering your language preference and your cookie choice — these do not require consent. With your consent, we also use analytics cookies (Google Analytics) to understand how the site is used. Analytics cookies are loaded only after you accept them in the cookie banner. You can change or withdraw your consent at any time through \"Cookie settings\" at the bottom of the page or by deleting the cookies in your browser."
     },
     "automated": {
       "title": "Automated Decision-Making",

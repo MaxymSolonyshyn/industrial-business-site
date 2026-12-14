@@ -3,6 +3,7 @@
 import { usePathname } from "next/navigation";
 import { useLanguage } from "../language/languageProvider";
 import LocaleLink from "../language/localeLink";
+import { openConsentSettings } from "@/lib/consent";
 
 export default function Footer() {
     const { t, lang } = useLanguage();
@@ -40,6 +41,10 @@ export default function Footer() {
                             <p className="footer px-0">{t.footer.registered_office}</p>
                             <p className="footer px-0">{t.footer.office_value}</p>
                         </div>
+
+                        <button type="button" onClick={openConsentSettings} className="footer footer-hover px-0 cursor-pointer">
+                            {t.footer.cookie_settings}
+                        </button>
                     </div>
                 </div>
 
@@ -93,6 +98,9 @@ export default function Footer() {
                     <LocaleLink href="/privacy" className="footer footer-hover h-auto px-0 text-[4.5vw]">
                         {t.privacy.title}
                     </LocaleLink>
+                    <button type="button" onClick={openConsentSettings} className="footer footer-hover h-auto px-0 text-[4.5vw] cursor-pointer">
+                        {t.footer.cookie_settings}
+                    </button>
                 </nav>
 
                 <div className="mt-[6vh] flex flex-col gap-[0.8vh]">

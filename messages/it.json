@@ -244,6 +244,7 @@
     "capitale_sociale": "Capitale sociale:",
     "capitale_sociale_value": "€ 50.000,00",
 
+    "cookie_settings": "Impostazioni cookie",
     "aria_footer": "Piè di pagina principale",
     "aria_footer_nav": "Navigazione piè di pagina"
   },
@@ -273,7 +274,7 @@
     },
     "legal_basis": {
       "title": "Base Giuridica",
-      "text": "Trattiamo i dati del modulo di contatto sulla base del tuo consenso (art. 6, par. 1, lett. a, GDPR), prestato spuntando la casella di consenso prima dell'invio, e del nostro legittimo interesse a rispondere alle richieste commerciali (art. 6, par. 1, lett. f, GDPR). I cookie analitici sono utilizzati solo sulla base del tuo consenso separato, prestato tramite il banner dei cookie. Puoi revocare il consenso in qualsiasi momento eliminando i cookie tramite le impostazioni del browser, senza pregiudicare la liceità del trattamento effettuato prima della revoca."
+      "text": "Trattiamo i dati del modulo di contatto sulla base del tuo consenso (art. 6, par. 1, lett. a, GDPR), prestato spuntando la casella di consenso prima dell'invio, e del nostro legittimo interesse a rispondere alle richieste commerciali (art. 6, par. 1, lett. f, GDPR). I cookie analitici sono utilizzati solo sulla base del tuo consenso separato, prestato tramite il banner dei cookie. Puoi revocare il consenso in qualsiasi momento tramite \"Impostazioni cookie\" in fondo alla pagina o eliminando i cookie dal browser, senza pregiudicare la liceità del trattamento effettuato prima della revoca."
     },
     "retention": {
       "title": "Conservazione dei Dati",
@@ -285,7 +286,7 @@
     },
     "cookies": {
       "title": "Cookie",
-      "text": "Utilizziamo cookie tecnicamente necessari per il funzionamento del sito, incluso il ricordo della preferenza linguistica e della tua scelta sui cookie — questi non richiedono consenso. Con il tuo consenso, utilizziamo anche cookie analitici (Google Analytics) per capire come viene utilizzato il sito. I cookie analitici vengono caricati solo dopo che li accetti nel banner dei cookie. Puoi revocare il consenso in qualsiasi momento eliminando i cookie tramite le impostazioni del browser."
+      "text": "Utilizziamo cookie tecnicamente necessari per il funzionamento del sito, incluso il ricordo della preferenza linguistica e della tua scelta sui cookie — questi non richiedono consenso. Con il tuo consenso, utilizziamo anche cookie analitici (Google Analytics) per capire come viene utilizzato il sito. I cookie analitici vengono caricati solo dopo che li accetti nel banner dei cookie. Puoi modificare o revocare il consenso in qualsiasi momento tramite \"Impostazioni cookie\" in fondo alla pagina o eliminando i cookie dal browser."
     },
     "automated": {
       "title": "Processo Decisionale Automatizzato",
