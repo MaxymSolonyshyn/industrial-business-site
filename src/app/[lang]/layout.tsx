@@ -8,6 +8,7 @@ import CookieBanner from "@/components/layout/cookieBanner";
 import GoogleAnalytics from "@/components/layout/googleAnalytics";
 import { siteConfig } from "@/lib/site";
 import { getMessages, locales, isLocale, ogLocale, type Locale } from "@/lib/i18n";
+import { fontVariables } from "@/lib/fonts";
 
 export function generateStaticParams() {
     return locales.map((lang) => ({ lang }));
@@ -107,16 +108,20 @@ export default async function LangLayout({
     };
 
     return (
-        <LanguageProvider lang={lang}>
-            <script
-                type="application/ld+json"
-                dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-            />
-            <Header />
-            {children}
-            <Footer />
-            <CookieBanner />
-            <GoogleAnalytics />
-        </LanguageProvider>
+        <html lang={lang} className={fontVariables}>
+            <body>
+                <LanguageProvider lang={lang}>
+                    <script
+                        type="application/ld+json"
+                        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+                    />
+                    <Header />
+                    {children}
+                    <Footer />
+                    <CookieBanner />
+                    <GoogleAnalytics />
+                </LanguageProvider>
+            </body>
+        </html>
     );
 }
