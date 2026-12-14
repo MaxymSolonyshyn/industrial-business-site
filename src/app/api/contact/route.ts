@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import nodemailer from "nodemailer";
+import nodemailer, { type Transporter } from "nodemailer";
 import { validateContact, escapeHtml } from "@/lib/contact";
 import { rateLimit } from "@/lib/rateLimit";
 
@@ -15,9 +15,9 @@ function clientIp(req: Request): string {
 // Reuse one transporter across requests (created lazily on first use) and bound
 // every SMTP step with timeouts, so a hung Gmail connection can't hang the
 // request / serverless function indefinitely.
-let cachedTransporter: nodemailer.Transporter | null = null;
+let cachedTransporter: Transporter | null = null;
 
-function getTransporter(user: string, pass: string): nodemailer.Transporter {
+function getTransporter(user: string, pass: string): Transporter {
     if (!cachedTransporter) {
         cachedTransporter = nodemailer.createTransport({
             service: "gmail",
