@@ -1,9 +1,7 @@
 import type { NextConfig } from "next";
 import { withSentryConfig } from "@sentry/nextjs/config";
 
-const nextConfig: NextConfig = {
-    allowedDevOrigins: ['192.168.1.197'],
-};
+const nextConfig: NextConfig = {};
 
 // Sentry build-time wrapper. Source-map upload is skipped automatically until
 // SENTRY_ORG / SENTRY_PROJECT / SENTRY_AUTH_TOKEN are set, so the build works
