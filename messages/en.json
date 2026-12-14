@@ -282,7 +282,7 @@
     },
     "sharing": {
       "title": "Data Sharing and International Transfers",
-      "text": "Your message is delivered and stored through Google (email service), which acts as our data processor. If analytics is enabled with your consent, usage data is also processed by Google. Google may process data on servers located outside the European Economic Area, including in the United States; such transfers are governed by appropriate safeguards, including the European Commission's Standard Contractual Clauses. We never sell your personal data or share it with third parties for marketing purposes."
+      "text": "Your message is delivered and stored through Google (email service), which acts as our data processor. If analytics is enabled with your consent, usage data is also processed by Google. Google may process data on servers located outside the European Economic Area, including in the United States; such transfers are governed by appropriate safeguards, including the European Commission's Standard Contractual Clauses. The map on the contacts page loads its tiles from OpenStreetMap, so your IP address is sent to OpenStreetMap servers. If error monitoring is enabled, Sentry collects technical data about errors on this website. We never sell your personal data or share it with third parties for marketing purposes."
     },
     "cookies": {
       "title": "Cookies",
