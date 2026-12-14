@@ -1,0 +1,316 @@
+{
+  "metadata": {
+    "site_title": "Industrial Co. — Industrial Equipment & Project Solutions",
+    "site_description": "Industrial Co. — industrial supplier providing dependable mechanical, electrical, and energy equipment with end-to-end project support worldwide.",
+    "home_h1": "Industrial Co. — Industrial equipment and project solutions",
+    "about": {
+      "title": "About Us",
+      "description": "Learn about Industrial Co., an industrial supplier providing mechanical, electrical, and energy equipment with end-to-end project support worldwide."
+    },
+    "services": {
+      "title": "Services",
+      "description": "Industrial Co. services: rigorous factory audits, on-site inspections, competitive sourcing, and technical consultation for industrial equipment worldwide."
+    },
+    "products": {
+      "title": "Products & Solutions",
+      "description": "Explore Industrial Co.'s range of high-quality mechanical, electrical, and energy equipment and tailor-made industrial project solutions."
+    },
+    "contacts": {
+      "title": "Contacts",
+      "description": "Get in touch with Industrial Co. in Milan, Italy for industrial sourcing, technical consultation, and tailor-made equipment solutions."
+    }
+  },
+
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "products_and_solutions": "Products & Solutions",
+    "about": "About us",
+    "contact": "Contacts",
+
+    "aria_main": "Main navigation",
+    "back_to_top": "Back to top",
+    "open_menu": "Open menu",
+    "close_menu": "Close menu"
+  },
+
+  "language": {
+    "aria_switch_en": "Switch to English",
+    "aria_switch_it": "Switch to Italian"
+  },
+
+  "home": {
+    "read_more": "Read more",
+
+    "hero": {
+      "title": "Industrial Solutions for Energy",
+      "description": "Your source for industrial supply and project solutions, delivering dependable mechanical, electrical, and energy equipment to markets worldwide"
+    },
+
+    "slides": {
+      "slide_1": {
+        "title_1": "Powering Industry",
+        "title_2": "Connecting Infrastructure",
+        "description": "High-quality electrical and mechanical equipment tailored for energy and process sectors worldwide",
+        "button": "Read more"
+      },
+      "slide_2": {
+        "title_1": "Uncompromising Quality",
+        "title_2": "Verified at the Source",
+        "description": "Rigorous factory audits and on-site inspections to guarantee that every piece of equipment meets strict international standards before delivery",
+        "button": "Read more"
+      },
+      "slide_3": {
+        "title_1": "Your Trusted Partner",
+        "title_2": "in Industrial Solutions",
+        "description": "Your source for industrial supply and project solutions, delivering dependable mechanical, electrical, and energy equipment to markets worldwide",
+        "button": "Read more"
+      },
+      "slide_4": {
+        "title_1": "Ready to Discuss",
+        "title_2": "Your Next Project?",
+        "description": "Get in touch with our expert team to receive competitive sourcing, technical consultation, or tailor-made industrial solutions for your enterprise",
+        "button": " Contact Us Now"
+      },
+      "aria_prev": "Previous slide",
+      "aria_next": "Next slide"
+    },
+
+    "our_mission": {
+      "title": "Our mission",
+      "text_1": "At Industrial Co., we help manufacturers, utilities, and engineering contractors keep their projects moving with dependable equipment and coordinated project solutions. We handle sourcing, technical guidance, and project coordination for demanding industrial applications. Our work rests on four strategic pillars:",
+      "argument_1": {
+        "lead": "Trusted Manufacturing Network",
+        "text": "We cooperate exclusively with carefully selected manufacturers and highly qualified technical specialists who meet international quality standards. Every supplier is thoroughly evaluated to ensure reliability, performance, and long-term consistency."
+      },
+      "argument_2": {
+        "lead": "Operational Excellence & Compliance",
+        "text": "Every solution we deliver complies with international standards and project-specific technical requirements. We ensure full documentation, quality control, and strict compliance throughout the entire supply process."
+      },
+      "argument_3": {
+        "lead": "Customer-Focused Partnership",
+        "text": "We believe successful projects are built on long-term relationships. By offering commercial flexibility, transparent communication, and dedicated after-sales assistance, we become a reliable partner rather than simply a supplier."
+      },
+      "argument_4": {
+        "lead": "Extended Warranty & Lifecycle Support",
+        "text": "Our commitment continues after delivery. Through extended warranty options, technical assistance, and long-term product support, we help our customers maximize equipment reliability and reduce operational risks throughout the asset lifecycle."
+      },
+      "text_2": "By adapting to changing market needs, Industrial Co. aims to remain a solid foundation for energy, infrastructure, water treatment, mining, and process industries and a dependable long-term partner for industrial projects everywhere.",
+
+      "mobile_text": "At Industrial Co., we help manufacturers, utilities, and engineering contractors keep their projects moving with dependable equipment and coordinated project solutions. We handle sourcing, technical guidance, and project coordination for demanding industrial applications.",
+
+      "image_alt": "Industrial factory"
+    },
+
+    "why_choose_us": {
+      "title": "Why choose us",
+      "argument_1": {
+        "title_1": "Verified Global",
+        "title_2": "Supplier Network",
+        "description": "Carefully selected manufacturers and trusted technical partners across Europe and Asia."
+      },
+      "argument_2": {
+        "title_1": "Sub-EPC &",
+        "title_2": "Procurement Solutions",
+        "description": "Complete equipment sourcing, sub-EPC services, and project procurement for industrial projects."
+      },
+      "argument_3": {
+        "title_1": "Extended Warranty",
+        "title_2": "& After-Sales Support",
+        "description": "Extended warranty options, technical assistance, and long-term customer support."
+      }
+    },
+
+    "contact_with_us": {
+      "title": "Contact with us",
+      "image_alt": "Contact Industrial Co.",
+      "text_1": "Name and Surname",
+      "text_2": "Email",
+      "text_3": "Phone number",
+      "text_4": "Equipment Details",
+      "button": "Send",
+
+      "sending": "Sending...",
+      "success": "Message sent!",
+      "error_required": "Fill all fields",
+      "error_email": "Invalid email",
+      "error_rate_limit": "Too many requests. Please try again later.",
+      "error_generic": "Something went wrong",
+      "consent_before": "I have read and accept the ",
+      "consent_link": "Privacy Policy",
+      "error_consent": "Please accept the Privacy Policy to continue"
+    }
+  },
+
+  "services": {
+    "title": "Services",
+    "service_1": {
+      "title": "International Procurement",
+      "description": "Industrial Co. provides comprehensive international procurement services for industrial, electrical, mechanical, and energy-sector equipment. We work with a global network of qualified manufacturers and suppliers to identify the most suitable solutions for each project. We manage supplier selection, commercial negotiations, and contract coordination to ensure the best value for our clients. Our focus is on quality, reliability, and compliance with international standards. We support clients throughout the entire process, from initial request to final delivery."
+    },
+    "service_2": {
+      "title": "EPC Subcontracting",
+      "description": "We provide reliable subcontracting support for EPC contractors by supplying equipment, coordinating manufacturers, managing technical requirements, and ensuring timely project execution. Our team works closely with clients and partners to deliver efficient procurement solutions while maintaining quality, compliance, and transparent communication throughout every stage of the project."
+    },
+    "service_3": {
+      "title": "Supplier Qualification",
+      "description": "Supplier qualification is essential to ensure successful project execution. We evaluate manufacturing capabilities, quality systems, certifications, and operational performance of partners. We verify compliance with international standards and project-specific requirements. This structured approach reduces procurement risks and improves supply chain reliability. Clients gain access to trusted suppliers and long-term sourcing partnerships."
+    },
+    "service_4": {
+      "title": "Factory Audits and Inspections",
+      "description": "We organize factory audits, production monitoring, and quality inspections to ensure compliance with project requirements. We review manufacturing processes, quality systems, documentation, and finished products. Detailed reporting provides full transparency throughout the production cycle. Early detection of issues helps avoid delays, non-conformities, and additional costs. We cooperate with manufacturers and independent inspectors when required."
+    },
+    "service_5": {
+      "title": "Industrial Project Supply",
+      "description": "We deliver complete supply solutions for industrial projects by sourcing high-quality equipment from verified manufacturers worldwide. From supplier selection and commercial negotiations to logistics, documentation, and after-sales support, we ensure a seamless procurement process tailored to each project’s technical and commercial requirements."
+    },
+    "service_6": {
+      "title": "Warranty and After-Sales Support",
+      "description": "Our support continues after equipment delivery is completed. We manage warranty claims, technical assistance, and communication with manufacturers. We support spare parts supply and resolution of operational issues. We maintain close coordination between clients and suppliers to ensure effective responses. After-sales support ensures long-term reliability and customer satisfaction."
+    }
+  },
+
+  "products_and_solutions": {
+    "title": "Products & Solutions",
+    "product_1": {
+      "title": "Electrical Equipment",
+      "text": "Comprehensive power distribution solutions, from high-voltage transformers and switchgears to robust cabling, built for maximum grid safety and efficiency.",
+      "description": "We supply a complete range of electrical equipment for stable and safe energy distribution in industrial and infrastructure projects. Our portfolio includes transformers, switchgear, circuit breakers, protection relays, substation equipment, and power cables. Each item is sourced from qualified manufacturers and selected to match the technical and environmental requirements of the project. We ensure full compliance with international standards for safety, efficiency, and long-term reliability. From medium-voltage distribution to complete substation packages, we support clients from specification through delivery."
+    },
+
+    "product_2": {
+      "title": "Rotating Equipment",
+      "text": "High-performance electric motors, generators, and heavy-duty gearboxes engineered to ensure uninterrupted operation in demanding industrial environments.",
+      "description": "We provide rotating equipment engineered for durability and efficiency in continuous, heavy-duty industrial operation. Our range covers electric motors, generators, gearboxes, and variable frequency drive (VFD) systems for a wide variety of applications. Every unit is selected to deliver stable mechanical performance, energy efficiency, and minimal downtime under demanding loads. We work with trusted manufacturers to match each machine to the exact power, speed, and duty requirements of the process. Reliable rotating equipment keeps critical operations running and reduces the total cost of ownership across the equipment lifecycle."
+    },
+
+    "product_3": {
+      "title": "Industrial Spare Parts & OEM Supply",
+      "text": "Rapid and reliable procurement of original equipment manufacturer (OEM) parts and critical components to minimize downtime across your facility.",
+      "description": "We provide fast, reliable access to original spare parts and critical components that keep industrial plants running without interruption. Through our network of OEM and qualified suppliers, we source both routine consumables and hard-to-find components across multiple equipment brands. Our procurement process prioritizes authenticity, quality, and delivery speed to minimize costly production stoppages. We support clients with parts identification, availability checks, and coordinated logistics for urgent requirements. Dependable spare-parts supply extends equipment life and protects long-term operational reliability."
+    },
+
+    "product_4": {
+      "title": "Process Equipment",
+      "text": "Advanced flow control and instrumentation systems, including precision pumps, compressors, and smart actuators for optimized process management.",
+      "description": "We deliver advanced process equipment that improves the accuracy, efficiency, and safety of industrial operations. Our offering includes pumps, compressors, valves, actuators, and instrumentation for precise control of fluids and processes. Each solution is selected to perform reliably within the specific pressures, temperatures, and media of the application. We coordinate with leading manufacturers to ensure compatibility, compliance, and consistent quality across the full process line. Well-matched process equipment enhances productivity and supports stable, repeatable operation across many sectors."
+    },
+
+    "product_5": {
+      "title": "Integrated EPC Supply",
+      "text": "Complete equipment sourcing, sub-EPC support, and project procurement for EPC contractors and industrial projects.",
+      "description": "Industrial Co. provides integrated EPC supply solutions, acting as a single procurement partner for engineering, procurement, and construction projects. We source and coordinate complete equipment packages — electrical, rotating, process, and auxiliary systems — from a global network of qualified manufacturers. From technical evaluation and commercial negotiation to expediting, logistics, and documentation, we manage the full supply scope so contractors can focus on execution. Our sub-EPC support reduces procurement complexity and controls cost and schedule risk, ensuring every package meets project specifications. We deliver reliable, on-time supply for industrial, energy, and infrastructure projects worldwide."
+    }
+  },
+
+  "about": {
+    "title": "About us",
+    "description_title": "Industrial Co.",
+    "description_1": "Industrial Co. is an industrial supply and engineering support business focused on sourcing, distributing, and delivering mechanical, electrical, and energy-sector equipment to customers at home and abroad.",
+    "description_2": "We work with manufacturing plants, utilities, engineering contractors, and infrastructure teams, offering dependable equipment, practical technical advice, and well-organised supply management. A broad base of manufacturers lets us shape solutions for energy, oil & gas, mining, water treatment, rail, and general industry.",
+    "description_3": "We pair technical know-how with flexible terms and attentive service, so we can stay with a project from the first question through delivery and after-sales care.",
+    "description_4": "We aim to earn lasting relationships by offering solutions that work, competitive sourcing, and professional support at every project stage.",
+    "image_alt_1": "Industrial Co. office",
+    "image_alt_2": "Industrial Co. office interior"
+  },
+
+  "contacts": {
+    "title": "Contacts",
+    "address": {
+      "title": "Address",
+      "value": "Via Esempio, 1, 20121 Milano MI"
+    },
+    "phone": {
+      "title": "Phone number",
+      "value": "+39 000 000 0000"
+    },
+    "email": {
+      "title": "Email",
+      "value": "info@example.com"
+    },
+    "button_description": "Or you can fill out the form",
+    "button_text": "Fill out",
+    "image_alt": "Industrial Co. office building",
+    "close": "Close form"
+  },
+
+  "footer": {
+    "registered_office": "Registered office:",
+    "office_value": "Via Esempio, 1, 20121 Milano MI",
+    "vat_number": "VAT & fiscal code:",
+    "vat_value": "00000000000",
+    "rea": "REA no.:",
+    "rea_value": "MI 0000000",
+    "capitale_sociale": "Share capital:",
+    "capitale_sociale_value": "€ 50.000,00",
+
+    "aria_footer": "Main footer",
+    "aria_footer_nav": "Footer navigation"
+  },
+
+  "cookie_banner": {
+    "text": "We use technically necessary cookies to make this site work, and — only with your consent — analytics cookies to understand how it is used. You can accept or reject analytics below.",
+    "accept": "Accept",
+    "reject": "Reject",
+    "policy_link": "Privacy Policy"
+  },
+
+  "privacy": {
+    "title": "Privacy Policy",
+    "last_updated": "Last updated: August 2026",
+    "intro": "Industrial Co. is committed to protecting your personal data. This Privacy Policy explains how we collect, use, and safeguard the information you provide through this website, in accordance with the EU General Data Protection Regulation (GDPR, Regulation (EU) 2016/679).",
+    "controller": {
+      "title": "Data Controller",
+      "text": "The data controller is Industrial Co., Via Esempio 1, 20121 Milano (MI), Italy. For any privacy-related request, you can contact us at info@example.com."
+    },
+    "data_collected": {
+      "title": "Data We Collect",
+      "text": "This website has no database and does not store your data on its own servers. When you submit the contact form, the only personal data processed is what you voluntarily provide — your name, email address, phone number, and message — which is sent directly to the owner's email inbox. We do not collect any special categories of personal data."
+    },
+    "purpose": {
+      "title": "Purpose of Processing",
+      "text": "The contact form has a single purpose: to let a prospective client get in touch with the owner. We use the data you submit only to read and respond to your enquiry and to manage the resulting business communication. We do not use it for newsletters or marketing."
+    },
+    "legal_basis": {
+      "title": "Legal Basis",
+      "text": "We process the contact-form data on the basis of your consent (Article 6(1)(a) GDPR), given by ticking the consent box before sending, and our legitimate interest in responding to business enquiries (Article 6(1)(f) GDPR). Analytics cookies are used only on the basis of your separate consent, given through the cookie banner. You may withdraw your consent at any time by deleting the cookies through your browser settings, without affecting the lawfulness of processing carried out before withdrawal."
+    },
+    "retention": {
+      "title": "Data Retention",
+      "text": "Because the form only sends an email, your message is kept in the owner's email inbox for no longer than 12 months from your last contact — or longer only if an ongoing business relationship requires it — after which it is deleted. Statistical data collected by analytics, if enabled, is retained according to the analytics provider's settings."
+    },
+    "sharing": {
+      "title": "Data Sharing and International Transfers",
+      "text": "Your message is delivered and stored through Google (email service), which acts as our data processor. If analytics is enabled with your consent, usage data is also processed by Google. Google may process data on servers located outside the European Economic Area, including in the United States; such transfers are governed by appropriate safeguards, including the European Commission's Standard Contractual Clauses. We never sell your personal data or share it with third parties for marketing purposes."
+    },
+    "cookies": {
+      "title": "Cookies",
+      "text": "We use technically necessary cookies required for the site to work, including remembering your language preference and your cookie choice — these do not require consent. With your consent, we also use analytics cookies (Google Analytics) to understand how the site is used. Analytics cookies are loaded only after you accept them in the cookie banner. You can withdraw your consent at any time by deleting the cookies through your browser settings."
+    },
+    "automated": {
+      "title": "Automated Decision-Making",
+      "text": "We do not carry out any automated decision-making or profiling based on your personal data."
+    },
+    "rights": {
+      "title": "Your Rights",
+      "text": "Under the GDPR you have the right to access, rectify, erase, restrict, or object to the processing of your personal data, the right to data portability, and the right to withdraw consent at any time. To exercise these rights, contact us at info@example.com. You also have the right to lodge a complaint with the Italian Data Protection Authority (Garante per la protezione dei dati personali)."
+    },
+    "contact": {
+      "title": "Contact",
+      "text": "For any question regarding this Privacy Policy or the processing of your personal data, please contact Industrial Co. at info@example.com."
+    }
+  },
+  "error_pages": {
+    "not_found": {
+      "title": "Page not found",
+      "message": "The page you are looking for doesn't exist or has been moved.",
+      "home": "Back to home"
+    },
+    "error": {
+      "title": "Something went wrong",
+      "message": "An unexpected error occurred. Please try again.",
+      "retry": "Try again"
+    },
+    "loading": "Loading…"
+  }
+}

@@ -1,0 +1,316 @@
+{
+  "metadata": {
+    "site_title": "Industrial Co. — Attrezzature Industriali e Soluzioni di Progetto",
+    "site_description": "Industrial Co. — fornitore industriale di apparecchiature meccaniche, elettriche ed energetiche affidabili, con supporto completo ai progetti in tutto il mondo.",
+    "home_h1": "Industrial Co. — Attrezzature industriali e soluzioni di progetto",
+    "about": {
+      "title": "Chi siamo",
+      "description": "Scopri Industrial Co., fornitore industriale di apparecchiature meccaniche, elettriche ed energetiche con supporto completo ai progetti in tutto il mondo."
+    },
+    "services": {
+      "title": "Servizi",
+      "description": "I servizi di Industrial Co.: rigorosi audit di fabbrica, ispezioni in loco, approvvigionamento competitivo e consulenza tecnica per apparecchiature industriali in tutto il mondo."
+    },
+    "products": {
+      "title": "Prodotti e Soluzioni",
+      "description": "Scopri la gamma Industrial Co. di apparecchiature meccaniche, elettriche ed energetiche di alta qualità e soluzioni industriali su misura."
+    },
+    "contacts": {
+      "title": "Contatti",
+      "description": "Contatta Industrial Co. a Milano, Italia, per approvvigionamento industriale, consulenza tecnica e soluzioni di apparecchiature su misura."
+    }
+  },
+
+  "nav": {
+    "home": "Home",
+    "services": "Servizi",
+    "products_and_solutions": "Prodotti & Soluzioni",
+    "about": "Chi siamo",
+    "contact": "Contatti",
+
+    "aria_main": "Navigazione principale",
+    "back_to_top": "Torna su",
+    "open_menu": "Apri il menu",
+    "close_menu": "Chiudi il menu"
+  },
+
+  "language": {
+    "aria_switch_en": "Passa all'inglese",
+    "aria_switch_it": "Passa all'italiano"
+  },
+
+  "home": {
+    "read_more": "Scopri di più",
+
+    "hero": {
+      "title": "Soluzioni Industriali per l’Energia",
+      "description": "Il punto di riferimento per forniture industriali e soluzioni di progetto, con apparecchiature meccaniche, elettriche ed energetiche affidabili per i mercati di tutto il mondo"
+    },
+
+    "slides": {
+      "slide_1": {
+        "title_1": "Alimentiamo l'Industria",
+        "title_2": "Connettiamo le Infrastrutture",
+        "description": "Apparecchiature elettriche e meccaniche di alta qualità, progettate su misura per i settori dell'energia e di processo in tutto il mondo",
+        "button": "Scopri di più"
+      },
+      "slide_2": {
+        "title_1": "Qualità Senza Compromessi",
+        "title_2": "Verificata alla Fonte",
+        "description": "Rigorosi audit di fabbrica e ispezioni in loco per garantire che ogni singola apparecchiatura rispetti i più severi standard internazionali prima della consegna",
+        "button": "Scopri di più"
+      },
+      "slide_3": {
+        "title_1": "Il Tuo Partner di Fiducia",
+        "title_2": "nelle Soluzioni Industriali",
+        "description": "Il punto di riferimento per forniture industriali e soluzioni di progetto, con apparecchiature meccaniche, elettriche ed energetiche affidabili per i mercati di tutto il mondo",
+        "button": "Scopri di più"
+      },
+      "slide_4": {
+        "title_1": "Pronto a Parlare",
+        "title_2": "del Tuo Prossimo Progetto?",
+        "description": "Mettiti in contatto con il nostro team di esperti per ricevere quotazioni competitive, consulenza tecnica o soluzioni industriali su misura per la tua impresa",
+        "button": "Contattaci Ora"
+      },
+      "aria_prev": "Slide precedente",
+      "aria_next": "Slide successiva"
+    },
+
+    "our_mission": {
+      "title": "La nostra missione",
+      "text_1": "In Industrial Co. aiutiamo aziende manifatturiere, utility e società di ingegneria a far avanzare i propri progetti con apparecchiature affidabili e soluzioni coordinate. Curiamo approvvigionamento, consulenza tecnica e coordinamento per applicazioni industriali impegnative. Il nostro lavoro poggia su quattro pilastri strategici:",
+      "argument_1": {
+        "lead": "Rete di Produzione Affidabile",
+        "text": "Collaboriamo esclusivamente con produttori accuratamente selezionati e specialisti tecnici altamente qualificati che soddisfano gli standard di qualità internazionali. Ogni fornitore viene valutato approfonditamente per garantire affidabilità, prestazioni e costanza a lungo termine."
+      },
+      "argument_2": {
+        "lead": "Eccellenza Operativa e Conformità",
+        "text": "Ogni soluzione che forniamo rispetta gli standard internazionali e i requisiti tecnici specifici del progetto. Garantiamo documentazione completa, controllo qualità e rigorosa conformità durante l'intero processo di fornitura."
+      },
+      "argument_3": {
+        "lead": "Partnership incentrata sul Cliente",
+        "text": "Crediamo che i progetti di successo si costruiscano su relazioni a lungo termine. Offrendo flessibilità commerciale, comunicazione trasparente e assistenza post-vendita dedicata, diventiamo un partner affidabile e non semplicemente un fornitore."
+      },
+      "argument_4": {
+        "lead": "Garanzia Estesa e Supporto per il Ciclo di Vita",
+        "text": "Il nostro impegno continua dopo la consegna. Attraverso opzioni di garanzia estesa, assistenza tecnica e supporto a lungo termine dei prodotti, aiutiamo i nostri clienti a massimizzare l'affidabilità delle apparecchiature e a ridurre i rischi operativi durante l'intero ciclo di vita degli asset."
+      },
+      "text_2": "Adattandosi alle nuove esigenze del mercato, Industrial Co. punta a restare una base solida per i settori dell'energia, delle infrastrutture, del trattamento delle acque, minerario e di processo, e un partner affidabile nel lungo periodo per i progetti industriali ovunque.",
+
+      "mobile_text": "In Industrial Co. aiutiamo aziende manifatturiere, utility e società di ingegneria a far avanzare i propri progetti con apparecchiature affidabili e soluzioni coordinate. Curiamo approvvigionamento, consulenza tecnica e coordinamento per applicazioni industriali impegnative.",
+
+      "image_alt": "Stabilimento industriale"
+    },
+
+    "why_choose_us": {
+      "title": "Perché scegliere noi",
+      "argument_1": {
+        "title_1": "Rete Globale di",
+        "title_2": "Fornitori Verificati",
+        "description": "Produttori accuratamente selezionati e partner tecnici di fiducia in tutta Europa e Asia."
+      },
+      "argument_2": {
+        "title_1": "Soluzioni Sub-EPC e",
+        "title_2": "di Approvvigionamento",
+        "description": "Approvvigionamento completo di apparecchiature, servizi sub-EPC e procurement di progetto per progetti industriali."
+      },
+      "argument_3": {
+        "title_1": "Garanzia Estesa",
+        "title_2": "e Assistenza Post-Vendita",
+        "description": "Opzioni di garanzia estesa, assistenza tecnica e supporto clienti a lungo termine."
+      }
+    },
+
+    "contact_with_us": {
+      "title": "Contattaci",
+      "image_alt": "Contatta Industrial Co.",
+      "text_1": "Nome e Cognome",
+      "text_2": "Email",
+      "text_3": "Numero di telefono",
+      "text_4": "Dettagli dell'apparecchiatura",
+      "button": "Invia",
+
+      "sending": "Invio in corso...",
+      "success": "Messaggio inviato!",
+      "error_required": "Compila tutti i campi",
+      "error_email": "Email non valida",
+      "error_rate_limit": "Troppe richieste. Riprova più tardi.",
+      "error_generic": "Qualcosa è andato storto",
+      "consent_before": "Ho letto e accetto l'",
+      "consent_link": "Informativa sulla Privacy",
+      "error_consent": "Accetta l'Informativa sulla Privacy per continuare"
+    }
+  },
+
+  "services": {
+    "title": "Servizi",
+    "service_1": {
+      "title": "Approvvigionamento Internazionale",
+      "description": "Industrial Co. offre servizi completi di approvvigionamento internazionale per apparecchiature industriali, elettriche, meccaniche e del settore energetico. Collaboriamo con una rete globale di produttori e fornitori qualificati per individuare le soluzioni più adatte a ciascun progetto. Gestiamo la selezione dei fornitori, le negoziazioni commerciali e il coordinamento contrattuale per garantire il miglior valore ai clienti. Ci concentriamo su qualità, affidabilità e conformità agli standard internazionali. Supportiamo i clienti in tutte le fasi del processo, dalla richiesta iniziale fino alla consegna finale."
+    },
+    "service_2": {
+      "title": "Subappalto EPC",
+      "description": "Offriamo un supporto affidabile in subappalto ai contraenti EPC, fornendo apparecchiature, coordinando i produttori, gestendo i requisiti tecnici e garantendo un'esecuzione puntuale del progetto. Il nostro team collabora a stretto contatto con clienti e partner per offrire soluzioni di approvvigionamento efficienti, mantenendo qualità, conformità e comunicazione trasparente in ogni fase del progetto."
+    },
+    "service_3": {
+      "title": "Qualificazione dei Fornitori",
+      "description": "La qualificazione dei fornitori è essenziale per garantire il successo dei progetti. Valutiamo capacità produttive, sistemi di qualità, certificazioni e prestazioni operative dei partner. Verifichiamo la conformità agli standard internazionali e ai requisiti specifici del progetto. Questo processo riduce i rischi di approvvigionamento e migliora l’affidabilità della supply chain. I clienti ottengono accesso a fornitori affidabili e relazioni di lungo periodo."
+    },
+    "service_4": {
+      "title": "Audit e Ispezioni di Fabbrica",
+      "description": "Organizziamo audit di fabbrica, monitoraggio della produzione e ispezioni di qualità per garantire la conformità ai requisiti di progetto. Controlliamo processi produttivi, sistemi di qualità, documentazione e prodotti finiti. Forniamo report dettagliati per garantire trasparenza durante tutto il ciclo produttivo. L’identificazione precoce di problemi riduce ritardi, non conformità e costi aggiuntivi. Collaboriamo con produttori e ispettori indipendenti quando necessario."
+    },
+    "service_5": {
+      "title": "Fornitura per Progetti Industriali",
+      "description": "Forniamo soluzioni di fornitura complete per progetti industriali, reperendo apparecchiature di alta qualità da produttori verificati in tutto il mondo. Dalla selezione dei fornitori e dalle negoziazioni commerciali alla logistica, alla documentazione e all'assistenza post-vendita, garantiamo un processo di approvvigionamento fluido e su misura per i requisiti tecnici e commerciali di ogni progetto."
+    },
+    "service_6": {
+      "title": "Garanzia e Assistenza Post-Vendita",
+      "description": "Il nostro supporto continua anche dopo la consegna delle apparecchiature. Gestiamo richieste di garanzia, assistenza tecnica e comunicazione con i produttori. Supportiamo la fornitura di ricambi e la risoluzione rapida dei problemi operativi. Manteniamo un contatto costante tra clienti e fornitori per garantire risposte efficaci. L’assistenza post-vendita assicura affidabilità e soddisfazione a lungo termine."
+    }
+  },
+
+  "products_and_solutions": {
+    "title": "Prodotti e Soluzioni",
+    "product_1": {
+      "title": "Apparecchiature Elettriche",
+      "text": "Soluzioni complete per la distribuzione dell'energia, dai trasformatori ad alta tensione e quadri elettrici ai cavi robusti, progettate per la massima sicurezza ed efficienza della rete.",
+      "description": "Forniamo una gamma completa di apparecchiature elettriche per una distribuzione energetica stabile e sicura nei progetti industriali e infrastrutturali. Il nostro portafoglio comprende trasformatori, quadri elettrici, interruttori, relè di protezione, apparecchiature per sottostazioni e cavi di potenza. Ogni componente proviene da produttori qualificati ed è selezionato in base ai requisiti tecnici e ambientali del progetto. Garantiamo la piena conformità agli standard internazionali di sicurezza, efficienza e affidabilità a lungo termine. Dalla distribuzione in media tensione ai pacchetti completi per sottostazioni, supportiamo i clienti dalla specifica fino alla consegna."
+    },
+
+    "product_2": {
+      "title": "Apparecchiature Rotanti",
+      "text": "Motori elettrici, generatori e riduttori per impieghi gravosi ad alte prestazioni, progettati per garantire un funzionamento ininterrotto in ambienti industriali esigenti.",
+      "description": "Forniamo apparecchiature rotanti progettate per durata ed efficienza in un funzionamento industriale continuo e gravoso. La nostra gamma comprende motori elettrici, generatori, riduttori e sistemi con azionamento a frequenza variabile (VFD) per le più diverse applicazioni. Ogni unità è selezionata per garantire prestazioni meccaniche stabili, efficienza energetica e minimi fermi impianto anche sotto carichi elevati. Collaboriamo con produttori affidabili per abbinare ogni macchina ai requisiti esatti di potenza, velocità e servizio del processo. Apparecchiature rotanti affidabili mantengono operative le attività critiche e riducono il costo totale lungo l’intero ciclo di vita."
+    },
+
+    "product_3": {
+      "title": "Ricambi Industriali e Fornitura OEM",
+      "text": "Approvvigionamento rapido e affidabile di ricambi originali (OEM) e componenti critici per ridurre al minimo i fermi impianto nel tuo stabilimento.",
+      "description": "Garantiamo un accesso rapido e affidabile a ricambi originali e componenti critici che mantengono gli impianti industriali in funzione senza interruzioni. Grazie alla nostra rete di produttori OEM e fornitori qualificati, reperiamo sia materiali di consumo sia componenti difficili da trovare per diverse marche di apparecchiature. Il nostro processo di approvvigionamento privilegia autenticità, qualità e rapidità di consegna per ridurre al minimo i costosi fermi produzione. Supportiamo i clienti con identificazione dei ricambi, verifica della disponibilità e logistica coordinata per le esigenze urgenti. Una fornitura affidabile di ricambi prolunga la vita degli impianti e protegge l’affidabilità operativa nel tempo."
+    },
+
+    "product_4": {
+      "title": "Apparecchiature di Processo",
+      "text": "Sistemi avanzati di controllo del flusso e strumentazione, tra cui pompe di precisione, compressori e attuatori intelligenti per una gestione ottimizzata dei processi.",
+      "description": "Forniamo apparecchiature di processo avanzate che migliorano la precisione, l’efficienza e la sicurezza delle operazioni industriali. La nostra offerta comprende pompe, compressori, valvole, attuatori e strumentazione per il controllo accurato di fluidi e processi. Ogni soluzione è selezionata per operare in modo affidabile alle specifiche pressioni, temperature e fluidi dell’applicazione. Collaboriamo con produttori leader per garantire compatibilità, conformità e qualità costante lungo l’intera linea di processo. Apparecchiature di processo ben dimensionate aumentano la produttività e assicurano un funzionamento stabile e ripetibile in numerosi settori."
+    },
+
+    "product_5": {
+      "title": "Fornitura EPC Integrata",
+      "text": "Approvvigionamento completo di apparecchiature, supporto sub-EPC e procurement di progetto per contraenti EPC e progetti industriali.",
+      "description": "Industrial Co. offre soluzioni di fornitura EPC integrate, agendo come unico partner di approvvigionamento per progetti di ingegneria, approvvigionamento e costruzione (EPC). Reperiamo e coordiniamo pacchetti completi di apparecchiature — sistemi elettrici, rotanti, di processo e ausiliari — da una rete globale di produttori qualificati. Dalla valutazione tecnica e dalla negoziazione commerciale al sollecito, alla logistica e alla documentazione, gestiamo l'intero ambito di fornitura affinché i contraenti possano concentrarsi sull'esecuzione. Il nostro supporto sub-EPC riduce la complessità dell'approvvigionamento e controlla i rischi di costo e tempistica, garantendo che ogni pacchetto rispetti le specifiche del progetto. Forniamo una fornitura affidabile e puntuale per progetti industriali, energetici e infrastrutturali in tutto il mondo."
+    }
+  },
+
+  "about": {
+    "title": "Chi siamo",
+    "description_title": "Industrial Co.",
+    "description_1": "Industrial Co. è un'impresa di forniture industriali e supporto tecnico che si occupa di approvvigionamento, distribuzione e consegna di apparecchiature meccaniche, elettriche e per il settore energetico a clienti in Italia e all'estero.",
+    "description_2": "Lavoriamo con impianti produttivi, utility, società di ingegneria e gruppi infrastrutturali, offrendo apparecchiature affidabili, consulenza tecnica concreta e una gestione ordinata delle forniture. Un'ampia base di produttori ci consente di definire soluzioni per energia, oil & gas, estrazione mineraria, trattamento delle acque, ferrovie e industria in genere.",
+    "description_3": "Uniamo competenza tecnica, condizioni flessibili e un servizio attento, così da seguire il progetto dalla prima richiesta fino alla consegna e all'assistenza post-vendita.",
+    "description_4": "Puntiamo a costruire rapporti duraturi offrendo soluzioni che funzionano, un approvvigionamento competitivo e un supporto professionale in ogni fase del progetto.",
+    "image_alt_1": "Ufficio di Industrial Co.",
+    "image_alt_2": "Interno dell'ufficio di Industrial Co."
+  },
+
+  "contacts": {
+    "title": "Contatti",
+    "address": {
+      "title": "Indirizzo",
+      "value": "Via Esempio, 1, 20121 Milano MI"
+    },
+    "phone": {
+      "title": "Telefono",
+      "value": "+39 000 000 0000"
+    },
+    "email": {
+      "title": "Email",
+      "value": "info@example.com"
+    },
+    "button_description": "Oppure puoi compilare il modulo",
+    "button_text": "Compila",
+    "image_alt": "Edificio degli uffici di Industrial Co.",
+    "close": "Chiudi il modulo"
+  },
+
+  "footer": {
+    "registered_office": "Sede legale:",
+    "office_value": "Via Esempio, 1, 20121 Milano MI",
+    "vat_number": "P.IVA e C.F.:",
+    "vat_value": "00000000000",
+    "rea": "REA:",
+    "rea_value": "MI 0000000",
+    "capitale_sociale": "Capitale sociale:",
+    "capitale_sociale_value": "€ 50.000,00",
+
+    "aria_footer": "Piè di pagina principale",
+    "aria_footer_nav": "Navigazione piè di pagina"
+  },
+
+  "cookie_banner": {
+    "text": "Utilizziamo cookie tecnicamente necessari per il funzionamento del sito e — solo con il tuo consenso — cookie analitici per capire come viene utilizzato. Puoi accettare o rifiutare l'analitica qui sotto.",
+    "accept": "Accetta",
+    "reject": "Rifiuta",
+    "policy_link": "Informativa sulla Privacy"
+  },
+
+  "privacy": {
+    "title": "Informativa sulla Privacy",
+    "last_updated": "Ultimo aggiornamento: agosto 2026",
+    "intro": "Industrial Co. si impegna a proteggere i tuoi dati personali. La presente Informativa sulla Privacy spiega come raccogliamo, utilizziamo e tuteliamo le informazioni che fornisci tramite questo sito web, in conformità con il Regolamento Generale sulla Protezione dei Dati dell'UE (GDPR, Regolamento (UE) 2016/679).",
+    "controller": {
+      "title": "Titolare del Trattamento",
+      "text": "Il titolare del trattamento è Industrial Co., Via Esempio 1, 20121 Milano (MI), Italia. Per qualsiasi richiesta relativa alla privacy puoi contattarci all'indirizzo info@example.com."
+    },
+    "data_collected": {
+      "title": "Dati che Raccogliamo",
+      "text": "Questo sito web non dispone di un database e non memorizza i tuoi dati sui propri server. Quando invii il modulo di contatto, gli unici dati personali trattati sono quelli che fornisci volontariamente — nome, indirizzo email, numero di telefono e messaggio — che vengono inviati direttamente alla casella di posta del titolare. Non raccogliamo categorie particolari di dati personali."
+    },
+    "purpose": {
+      "title": "Finalità del Trattamento",
+      "text": "Il modulo di contatto ha un'unica finalità: consentire a un potenziale cliente di mettersi in contatto con il titolare. Utilizziamo i dati che invii solo per leggere e rispondere alla tua richiesta e gestire la conseguente comunicazione commerciale. Non li utilizziamo per newsletter o marketing."
+    },
+    "legal_basis": {
+      "title": "Base Giuridica",
+      "text": "Trattiamo i dati del modulo di contatto sulla base del tuo consenso (art. 6, par. 1, lett. a, GDPR), prestato spuntando la casella di consenso prima dell'invio, e del nostro legittimo interesse a rispondere alle richieste commerciali (art. 6, par. 1, lett. f, GDPR). I cookie analitici sono utilizzati solo sulla base del tuo consenso separato, prestato tramite il banner dei cookie. Puoi revocare il consenso in qualsiasi momento eliminando i cookie tramite le impostazioni del browser, senza pregiudicare la liceità del trattamento effettuato prima della revoca."
+    },
+    "retention": {
+      "title": "Conservazione dei Dati",
+      "text": "Poiché il modulo si limita a inviare un'email, il tuo messaggio è conservato nella casella di posta del titolare per non più di 12 mesi dall'ultimo contatto — o più a lungo solo se un rapporto commerciale in corso lo richiede — dopodiché viene eliminato. I dati statistici raccolti dall'analitica, se attivata, sono conservati secondo le impostazioni del fornitore di analitica."
+    },
+    "sharing": {
+      "title": "Condivisione dei Dati e Trasferimenti Internazionali",
+      "text": "Il tuo messaggio viene consegnato e conservato tramite Google (servizio di posta elettronica), che agisce come nostro responsabile del trattamento. Se l'analitica è attivata con il tuo consenso, anche i dati di utilizzo sono trattati da Google. Google può trattare i dati su server situati al di fuori dello Spazio Economico Europeo, inclusi gli Stati Uniti; tali trasferimenti sono regolati da garanzie adeguate, incluse le Clausole Contrattuali Standard della Commissione Europea. Non vendiamo mai i tuoi dati personali né li condividiamo con terzi per finalità di marketing."
+    },
+    "cookies": {
+      "title": "Cookie",
+      "text": "Utilizziamo cookie tecnicamente necessari per il funzionamento del sito, incluso il ricordo della preferenza linguistica e della tua scelta sui cookie — questi non richiedono consenso. Con il tuo consenso, utilizziamo anche cookie analitici (Google Analytics) per capire come viene utilizzato il sito. I cookie analitici vengono caricati solo dopo che li accetti nel banner dei cookie. Puoi revocare il consenso in qualsiasi momento eliminando i cookie tramite le impostazioni del browser."
+    },
+    "automated": {
+      "title": "Processo Decisionale Automatizzato",
+      "text": "Non effettuiamo alcun processo decisionale automatizzato né profilazione basata sui tuoi dati personali."
+    },
+    "rights": {
+      "title": "I Tuoi Diritti",
+      "text": "Ai sensi del GDPR hai il diritto di accedere, rettificare, cancellare, limitare o opporti al trattamento dei tuoi dati personali, il diritto alla portabilità dei dati e il diritto di revocare il consenso in qualsiasi momento. Per esercitare questi diritti contattaci all'indirizzo info@example.com. Hai inoltre il diritto di proporre reclamo al Garante per la protezione dei dati personali."
+    },
+    "contact": {
+      "title": "Contatti",
+      "text": "Per qualsiasi domanda riguardante la presente Informativa sulla Privacy o il trattamento dei tuoi dati personali, contatta Industrial Co. all'indirizzo info@example.com."
+    }
+  },
+  "error_pages": {
+    "not_found": {
+      "title": "Pagina non trovata",
+      "message": "La pagina che stai cercando non esiste o è stata spostata.",
+      "home": "Torna alla home"
+    },
+    "error": {
+      "title": "Si è verificato un errore",
+      "message": "Si è verificato un errore imprevisto. Riprova.",
+      "retry": "Riprova"
+    },
+    "loading": "Caricamento…"
+  }
+}

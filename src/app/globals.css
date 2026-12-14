@@ -1,0 +1,146 @@
+@import "tailwindcss";
+
+/* The mobile layout targets real touch devices only: a narrow-ish viewport AND
+   a coarse (touch) pointer. The 1024px threshold also covers touch tablets in
+   portrait (iPad etc.). A mouse-driven desktop keeps the desktop layout at ANY
+   browser zoom level — zoom shrinks the CSS viewport width, but the primary
+   pointer stays `fine`, so the mobile layout is never triggered. */
+@custom-variant mobile (@media (max-width: 1024px) and (pointer: coarse));
+@custom-variant desktop (@media not all and (max-width: 1024px) and (pointer: coarse));
+
+/* Disable the mobile rubber-band overscroll so an abrupt scroll to the very top
+   or bottom can't bounce the page and reveal the white background above the
+   header / below the footer. */
+html,
+body {
+    overscroll-behavior: none;
+}
+
+@theme inline {
+    --font-alumni: var(--font-alumni), sans-serif;
+    --font-roboto: var(--font-roboto), sans-serif;
+}
+
+@theme {
+    --color-white: #F3F3F3;
+    --color-black: #1C1C1C;
+    --color-gray: #4e4e4e;
+    --color-red: #C42222;
+    --color-secondary-red: #970D0D;
+
+    --spacing-footer: 2.777vh;
+
+    --text-logo-text: clamp(60px, calc(4vw + 4vh), 120px);
+    --text-nav-btn: clamp(10px, calc(0.85vw + 0.85vh), 20px);
+    --text-switcher: clamp(8px, calc(0.6vw + 0.6vh), 17px);
+    --text-why-choose: clamp(16px, calc(1.1vw + 1.1vh), 32px);
+    --text-slide-header: clamp(45px, calc(3vw + 3vh), 89px);
+    --text-regular-header: clamp(32px, calc(2.4vw + 2.4vh), 62px);
+    --text-regular-secondary: clamp(16px, calc(1.5vw + 1.5vh), 32px);
+    --text-regular-text: clamp(11px, calc(0.8vw + 0.8vh), 22px);
+    --text-small-text: clamp(7px, calc(0.6vw + 0.6vh), 15px);
+
+}
+
+@layer components {
+
+    .logo-text {
+        @apply font-alumni font-normal text-logo-text text-white leading-none;
+    }
+
+    .nav-button {
+        @apply inline-flex items-center justify-center w-auto whitespace-nowrap px-[1vw] py-[0.488vh] font-roboto font-normal text-nav-btn text-center leading-none tracking-normal border-b-[0.111vh] border-transparent transition-colors duration-500 ease-in-out;
+
+        &:hover {
+            @apply opacity-100;
+        }
+    }
+
+    .ls-button {
+        @apply font-roboto font-light text-switcher leading-none;
+    }
+
+    .side-menu {
+        @apply font-alumni font-extrabold text-black leading-none;
+    }
+
+    .slide-header {
+        @apply font-alumni font-extrabold text-slide-header text-white leading-none tracking-normal;
+    }
+
+    .slide-text {
+        @apply font-roboto font-light text-why-choose text-white leading-none tracking-normal;
+    }
+
+    .slide-button {
+        @apply font-roboto text-regular-text font-semibold leading-none tracking-normal text-white;
+
+        @apply bg-red px-[1vw] py-[1.5vh] rounded-[0.222vw] transition-colors duration-200;
+
+        /* Darken only on devices with a real hover (mouse); on touch `:hover`
+           sticks after a tap and would leave the button stuck on the darker red. */
+        @media (hover: hover) {
+            &:hover {
+                @apply bg-secondary-red;
+            }
+        }
+    }
+
+    .regular-header {
+        @apply font-alumni font-extrabold text-regular-header text-black leading-none tracking-normal;
+    }
+
+    .regular-text {
+        @apply font-roboto font-semibold text-regular-text text-black leading-[3.4vh] tracking-normal;
+    }
+
+    .product-card-text {
+        @apply font-roboto font-normal text-small-text text-black leading-[2.5vh] tracking-normal;
+    }
+
+    .why-choose-us-header {
+        @apply font-roboto font-normal text-why-choose text-white text-center leading-[4vh] px-[1.458vw] py-[1.111vh];
+    }
+
+    .read-more {
+        @apply font-roboto font-semibold text-regular-text text-black leading-none tracking-normal;
+    }
+
+    .footer {
+        @apply h-footer px-[0.444vw] pt-[0.444vh] font-roboto font-normal text-small-text text-white leading-none tracking-wide;
+    }
+
+    .footer-hover {
+        @apply whitespace-nowrap border-b-[0.111vh] border-transparent transition-colors duration-500 ease-in-out;
+
+        &:hover {
+            @apply border-white opacity-100;
+        }
+    }
+}
+
+/* Dim the required OpenStreetMap attribution so it reads as a subtle credit,
+   not a prominent watermark. It must stay visible/legible for the OSM licence,
+   so it returns to full opacity on hover/focus. */
+.leaflet-control-attribution {
+    opacity: 0.45;
+    transition: opacity 0.2s ease-in-out;
+}
+
+.leaflet-control-attribution:hover,
+.leaflet-control-attribution:focus-within {
+    opacity: 1;
+}
+
+/* Respect the OS "reduce motion" setting for any CSS-driven animation /
+   transition that framer-motion's MotionConfig doesn't cover. */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
