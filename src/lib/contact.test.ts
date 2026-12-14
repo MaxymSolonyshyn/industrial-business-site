@@ -6,6 +6,7 @@ const valid = {
     email: "mario@example.com",
     phone: "+39 333 1234567",
     message: "I would like a quote.",
+    consent: true,
 };
 
 describe("validateContact", () => {
@@ -57,6 +58,21 @@ describe("validateContact", () => {
                 expect(r.code).toBe("invalid");
             }
         }
+    });
+
+    it("rejects a payload without consent", () => {
+        const withoutConsent = { ...valid, consent: undefined };
+        expect(validateContact(withoutConsent)).toEqual({ ok: false, field: "consent", code: "required" });
+    });
+
+    it("rejects consent that is false or not a boolean", () => {
+        for (const consent of [false, "true", 1]) {
+            expect(validateContact({ ...valid, consent })).toEqual({ ok: false, field: "consent", code: "required" });
+        }
+    });
+
+    it("accepts consent true", () => {
+        expect(validateContact({ ...valid, consent: true }).ok).toBe(true);
     });
 });
 

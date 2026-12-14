@@ -20,9 +20,9 @@ export const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 export type ValidationResult =
     | { ok: true; data: ContactPayload }
-    | { ok: false; field: ContactField; code: "required" | "too_long" | "invalid" };
+    | { ok: false; field: ContactField | "consent"; code: "required" | "too_long" | "invalid" };
 
-/** Authoritative validation. Rejects non-strings, empties, over-length, bad email. */
+/** Authoritative validation. Rejects non-strings, empties, over-length, bad email, missing consent. */
 export function validateContact(input: unknown): ValidationResult {
     if (typeof input !== "object" || input === null) {
         return { ok: false, field: "name", code: "required" };
@@ -49,6 +49,11 @@ export function validateContact(input: unknown): ValidationResult {
 
     if (!emailRegex.test(data.email)) {
         return { ok: false, field: "email", code: "invalid" };
+    }
+
+    // Only a real boolean counts, so the privacy consent cannot be skipped by calling the API directly.
+    if (record.consent !== true) {
+        return { ok: false, field: "consent", code: "required" };
     }
 
     return { ok: true, data };

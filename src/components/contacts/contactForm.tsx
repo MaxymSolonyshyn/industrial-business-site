@@ -68,7 +68,7 @@ export default function ContactForm({ className = "", title, titleClassName = ""
             const res = await fetch("/api/contact", {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
-                body: JSON.stringify(form),
+                body: JSON.stringify({ ...form, consent }),
             });
 
             if (!res.ok) {
